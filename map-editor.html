@@ -6,7 +6,7 @@
 <title>Train Board Studio</title>
 <style>
 :root{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:#182a3b;background:#eaf0f4;font-size:16px;color-scheme:light}
-*{box-sizing:border-box}body{margin:0}button,input,select{font:inherit}button{cursor:pointer}button,input,select{border:1px solid #bbc9d3;border-radius:7px}button{background:white;color:#182a3b;padding:9px 12px;font-weight:600}button:hover{background:#edf4f8;border-color:#617e91}button:disabled{opacity:.4;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #048b99;outline-offset:3px}input{min-width:0;padding:9px 10px;background:white;color:#182a3b}input[type=range]{width:100%;padding:0;accent-color:#007c88}button.primary{background:#087784;color:white;border-color:#087784}button.primary:hover{background:#065d67}button.danger{color:#a12c36}h1{font-size:20px;letter-spacing:-.5px;margin:0}main{display:grid;grid-template-columns:minmax(0,1fr) 300px;min-height:calc(100vh - 232px)}.workspace{padding:20px;min-width:0;overflow:auto;position:relative}.sheet{background:white;box-shadow:0 5px 22px #17334b22;max-width:1500px;min-width:640px;margin:auto;position:relative;aspect-ratio:420/297}.sheet svg{width:100%;height:100%;display:block;touch-action:none;user-select:none}.sheet svg [data-city]{cursor:grab}.sheet svg [data-city-label]{cursor:move}.sheet svg [data-route]{cursor:grab}.sheet svg .bend-handle{cursor:crosshair}.empty-note{pointer-events:none;position:absolute;inset:34% 12% auto;text-align:center;color:#526b7c}.empty-note h2{font-size:25px;letter-spacing:-.7px;font-weight:600;color:#182a3b}.empty-note p{font-size:16px;line-height:1.7;margin:8px}.key{display:inline-block;padding:2px 7px;border:1px solid #bdcbd4;border-radius:5px;font-size:13px;background:#f6f9fb}.workspace-help{font-size:14px;color:#4b6374;line-height:1.6;max-width:1500px;margin:14px auto 0}aside{border-left:1px solid #cbd6dd;background:#f8fafc;padding:22px 18px;overflow:auto}aside h2{font-size:16px;margin:0 0 12px}aside h3{font-size:14px;margin:20px 0 9px}aside p{font-size:14px;line-height:1.6;color:#4b6374;margin:8px 0}aside section+section{border-top:1px solid #d7e1e7;margin-top:22px;padding-top:20px}.field{display:grid;gap:7px;font-size:14px;margin-bottom:16px}.field input{width:100%;font-size:15px}.selection-title{font-size:16px;font-weight:650;overflow-wrap:anywhere;line-height:1.5;margin-bottom:6px}.wide{width:100%;margin-top:10px}.stats{display:flex;gap:12px;margin-bottom:12px}.stats strong{display:block;font-size:26px;font-weight:650;color:#182a3b}.stats div{flex:1;font-size:13px;color:#526b7c}.counts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;font-size:14px;align-items:center}.counts span:nth-child(3n){text-align:right}.counts .muted{font-size:12px;color:#526b7c}.counts .match{color:#087160;font-weight:650}.error{color:#a12c36!important}.hint{color:#657c8c;font-size:13px!important}.bottom{position:sticky;bottom:0;z-index:2;background:white;border-top:1px solid #cbd6dd;padding:14px 24px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}.bottom form{display:flex;gap:8px;align-items:center;flex:1;max-width:620px}.bottom label{font-size:14px;font-weight:650;white-space:nowrap}.bottom input{flex:1}.bottom button{white-space:nowrap}#status{font-size:14px;color:#4b6374;flex:1;min-width:190px}.check{display:flex;gap:8px;align-items:center;font-size:14px;margin:10px 0}.print-only{display:none}[hidden]{display:none!important}
+*{box-sizing:border-box}body{margin:0}button,input,select{font:inherit}button{cursor:pointer}button,input,select{border:1px solid #bbc9d3;border-radius:7px}button{background:white;color:#182a3b;padding:9px 12px;font-weight:600}button:hover{background:#edf4f8;border-color:#617e91}button:disabled{opacity:.4;cursor:default}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #048b99;outline-offset:3px}input{min-width:0;padding:9px 10px;background:white;color:#182a3b}input[type=range]{width:100%;padding:0;accent-color:#007c88}button.primary{background:#087784;color:white;border-color:#087784}button.primary:hover{background:#065d67}button.danger{color:#a12c36}h1{font-size:20px;letter-spacing:-.5px;margin:0}main{display:grid;grid-template-columns:minmax(0,1fr) 300px;min-height:calc(100vh - 232px)}.workspace{padding:20px;min-width:0;overflow:auto;position:relative}.sheet{background:white;box-shadow:0 5px 22px #17334b22;max-width:1500px;min-width:640px;margin:auto;position:relative;aspect-ratio:420/297}.sheet svg{width:100%;height:100%;display:block;touch-action:none;user-select:none}.sheet svg [data-city]{cursor:grab}.sheet svg [data-city-label]{cursor:move}.sheet svg [data-route]{cursor:grab}.empty-note{pointer-events:none;position:absolute;inset:34% 12% auto;text-align:center;color:#526b7c}.empty-note h2{font-size:25px;letter-spacing:-.7px;font-weight:600;color:#182a3b}.empty-note p{font-size:16px;line-height:1.7;margin:8px}.key{display:inline-block;padding:2px 7px;border:1px solid #bdcbd4;border-radius:5px;font-size:13px;background:#f6f9fb}aside{border-left:1px solid #cbd6dd;background:#f8fafc;padding:22px 18px;overflow:auto}aside h2{font-size:16px;margin:0 0 12px}aside h3{font-size:14px;margin:20px 0 9px}aside p{font-size:14px;line-height:1.6;color:#4b6374;margin:8px 0}aside section+section{border-top:1px solid #d7e1e7;margin-top:22px;padding-top:20px}.field{display:grid;gap:7px;font-size:14px;margin-bottom:16px}.field input{width:100%;font-size:15px}.selection-title{font-size:16px;font-weight:650;overflow-wrap:anywhere;line-height:1.5;margin-bottom:6px}.wide{width:100%;margin-top:10px}.stats{display:flex;gap:12px;margin-bottom:12px}.stats strong{display:block;font-size:26px;font-weight:650;color:#182a3b}.stats div{flex:1;font-size:13px;color:#526b7c}.counts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;font-size:14px;align-items:center}.counts span:nth-child(3n){text-align:right}.counts .muted{font-size:12px;color:#526b7c}.counts .match{color:#087160;font-weight:650}.error{color:#a12c36!important}.hint{color:#657c8c;font-size:13px!important}.bottom{position:sticky;bottom:0;z-index:2;background:white;border-top:1px solid #cbd6dd;padding:14px 24px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}.bottom form{display:flex;gap:8px;align-items:center;flex:1;max-width:620px}.bottom label{font-size:14px;font-weight:650;white-space:nowrap}.bottom input{flex:1}.bottom button{white-space:nowrap}#status{font-size:14px;color:#4b6374;flex:1;min-width:190px}.check{display:flex;gap:8px;align-items:center;font-size:14px;margin:10px 0}.print-only{display:none}[hidden]{display:none!important}
 @media(max-width:1000px){main{grid-template-columns:minmax(0,1fr) 260px}aside{padding:18px 12px}.workspace{padding:12px}}
 @media(max-width:720px){main{display:block}aside{border-left:0;border-top:1px solid #cbd6dd;display:grid;grid-template-columns:1fr 1fr;gap:0}aside section+section{border:0;margin:0;padding:0}.workspace{overflow:auto}.sheet{min-width:680px}.bottom{position:static;padding:14px}.bottom form{flex-basis:100%}.bottom label{display:none}.empty-note h2{font-size:22px}}
 @page{size:A3 landscape;margin:0}
@@ -15,7 +15,7 @@
 <style id="page-format">@page{size:A3 landscape;margin:0}</style>
 <style>
 .bottom{position:relative;bottom:auto}
-@media print{body[data-print="tickets"] .print-only{width:215.9mm;height:auto}body[data-print="tickets"] .print-only>.ticket-sheet>svg{display:block;width:215.9mm;height:279.4mm}.ticket-sheet{width:215.9mm;height:279.4mm;break-inside:avoid;break-after:page;page-break-after:always}.ticket-sheet:last-child{break-after:auto;page-break-after:auto}}
+@media print{body[data-print="tickets"] .print-only{width:215.9mm;height:auto}body[data-print="tickets"] .print-only>.ticket-sheet>svg{display:block;width:215.9mm;height:279.4mm}.ticket-sheet{print-color-adjust:exact;-webkit-print-color-adjust:exact;width:215.9mm;height:279.4mm;break-inside:avoid;break-after:page;page-break-after:always}.ticket-sheet:last-child{break-after:auto;page-break-after:auto}}
 @media print{body[data-print="tracking"] .print-only,body[data-print="tracking"] .print-only>svg{width:215.9mm;height:279.4mm;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
 body{height:auto;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;overflow:visible}
 main{flex:1;min-height:0;overflow:visible;align-items:stretch}.main-content{min-width:0;min-height:0;overflow:visible}aside{min-height:0;overflow:visible;align-self:stretch;padding:14px 12px}
@@ -83,11 +83,16 @@ aside h2{margin-bottom:8px}aside h3{margin:10px 0 6px}aside p{margin:6px 0;line-
   .lane-count button{min-height:34px;padding:4px;font-size:15px;font-variant-numeric:tabular-nums}
   .lane-count button[aria-pressed=true]{background:#70d5e0;color:#0f202c;border-color:#70d5e0;font-weight:700}
   .lane-count button[value="0"][aria-pressed=false]:hover{background:#602d3a;border-color:#ffacb5;color:#fff}
-  .track-row,.track-color{display:grid;align-items:center;grid-template-columns:58px minmax(0,1fr) var(--value-width);gap:6px;margin:8px 0}
+  .track-row,.track-color{display:grid;align-items:center;grid-template-columns:68px minmax(0,1fr) var(--value-width);gap:6px;margin:8px 0}
   .track-row label,.lane-count-label,.track-color-label{color:#a9bdcb}
   .connection-editor input[type=number]{height:32px;width:var(--value-width);padding:0 3px;appearance:textfield;text-align:center;font-size:13px;font-variant-numeric:tabular-nums}
   .connection-editor input::-webkit-inner-spin-button,.connection-editor input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
   .connection-editor input:invalid{border-color:#ffacb5}
+  .requirement-label{display:flex;align-items:center;justify-content:space-between}
+  .requirement-label button{display:grid;place-items:center;width:24px;height:28px;min-width:0;padding:0;border:0;background:transparent;color:#70d5e0}
+  .requirement-label button:hover{background:#285a6c;color:white}
+  .connection-editor .percent-box input[type=number]{padding-right:16px;text-align:right}
+  .connection-editor .percent-box::after{right:4px;font-size:12px}
   .track-row input[type=range]{margin:0;padding:0}
   .track-palette{grid-column:2/-1;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:3px}
   .connection-editor .track-palette button{display:grid;place-items:center;min-width:0;height:28px;padding:0;background:var(--color);border:1px solid #ffffff52;border-radius:4px;color:white}
@@ -100,13 +105,13 @@ aside h2{margin-bottom:8px}aside h3{margin:10px 0 6px}aside p{margin:6px 0;line-
   .lane-picker button{display:flex;align-items:center;justify-content:center;gap:4px;flex:1;padding:7px 3px;font-size:12px;white-space:nowrap}
   .lane-picker button[aria-pressed=true]{color:white;background:#285a6c;border-color:#70d5e0;box-shadow:inset 0 0 0 1px #70d5e0}
   .lane-color{width:12px;height:12px;border:1px solid #ffffff70;border-radius:3px}
-  .lane-water{background:#1569ba;color:white;border-radius:10px;font-size:11px;min-width:16px;padding:1px 3px}
-  .track-actions{display:flex;gap:5px;flex-wrap:wrap;margin-top:20px}
-  .track-actions button{font-size:13px;padding:6px 8px}
+  .lane-requirement{background:#1569ba;color:white;border-radius:10px;font-size:11px;min-width:16px;padding:1px 3px}
+  .lane-requirement.lane-tunnel{background:#8a2950}
+
   .board-visibility{margin-bottom:10px}
   #layer-actions{display:flex;gap:6px;margin-bottom:10px}
   #layer-actions button{padding:6px 12px;font-size:13px}
-  .slider-row,.background-row{display:grid;grid-template-columns:66px minmax(0,1fr);gap:8px;align-items:center;font-size:14px}
+  .slider-row,.theme-row{display:grid;grid-template-columns:66px minmax(0,1fr);gap:8px;align-items:center;font-size:14px}
   .slider-row{grid-template-columns:66px minmax(0,1fr) 68px;margin-bottom:8px}
   .slider-row label{color:#a9bdcb}
   .slider-row input[type=range]{margin:0;padding:0}
@@ -116,18 +121,24 @@ aside h2{margin-bottom:8px}aside h3{margin:10px 0 6px}aside p{margin:6px 0;line-
   .percent-box input::-webkit-inner-spin-button,.percent-box input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
   .percent-box input:invalid{border-color:#ffacb5}
   #panel-Board .board-group-start,#panel-Board section+section{border-top:0;margin-top:42px;padding-top:0}
-  .background-row{margin-bottom:10px;container-type:inline-size}
-  #background-label{color:#a9bdcb;font-size:14px}
-  .background-options{display:flex;flex:1;gap:3px}
-  .background-options button{flex:1 0 auto;padding:5px 0;font-size:12px}
-  @container(max-width:300px){
-    .background-options button{font-size:11px;letter-spacing:-.15px}
-    .background-options #map-background{width:26px;padding:2px}
+  .theme-row{margin-bottom:10px}
+  .theme-row label{color:#a9bdcb}
+  .theme-field{position:relative}
+  #theme{width:100%;height:34px;padding:0 8px;font-size:14px;cursor:pointer}
+  .theme-field::after,#theme option::after{
+    content:"";width:13px;height:13px;border-radius:3px;background:var(--first);
+    box-shadow:0 0 0 1px #ffffff50,17px 0 var(--second),17px 0 0 1px #ffffff50,34px 0 var(--third),34px 0 0 1px #ffffff50;
   }
-  .background-options button[aria-pressed=true]{background:#285a6c;border-color:#70d5e0;color:white;box-shadow:inset 0 0 0 1px #70d5e0}
-  #map-background{width:32px;height:32px;padding:3px;cursor:pointer}
-  #map-background::-webkit-color-swatch-wrapper{padding:0}
-  #map-background::-webkit-color-swatch{border:0;border-radius:3px}
+  .theme-field::after{position:absolute;right:74px;top:50%;transform:translateY(-50%);pointer-events:none}
+  @supports (appearance:base-select){
+    #theme,#theme::picker(select){appearance:base-select}
+    #theme{align-items:center}
+    #theme::picker(select){background:#15222d;color:#eff6fa;border:1px solid #405968;border-radius:7px;padding:4px}
+    #theme option{display:flex;align-items:center;gap:6px;min-height:34px;padding:4px 8px;border-radius:4px}
+    #theme option::after{margin-left:auto;margin-right:25px}
+    #theme option:checked{background:#285a6c}
+    #theme option:is(:hover,:focus-visible){background:#334e62}
+  }
   .board-fields{display:grid;grid-template-columns:max-content minmax(0,1fr);row-gap:6px;margin-bottom:10px;font-size:14px}
   .board-fields label{display:flex;align-items:center;padding:0 9px;background:#243745;border:1px solid #405968;border-right:0;border-radius:6px 0 0 6px}
   .board-fields :is(input,select){width:100%;height:34px;padding:0 8px;border-radius:0 6px 6px 0;font-size:inherit}
@@ -181,6 +192,9 @@ aside h2{margin-bottom:8px}aside h3{margin:10px 0 6px}aside p{margin:6px 0;line-
   }
   .sheet{min-width:0;container-type:inline-size}
   main:has(#tab-File[aria-selected="true"]) #map-sheet{opacity:.4;pointer-events:none}
+  main:has(#tab-Board[aria-selected="true"]) #canvas #map-network{opacity:.3}
+  #canvas [data-title-box]{cursor:grab;pointer-events:all;fill:transparent}
+  #canvas [data-title-box]:hover{stroke:#028f9c;stroke-width:.35;stroke-dasharray:1.6 1}
   @container(max-width:600px){.empty-note{inset:25% 6% auto}.empty-note h2{font-size:19px}.empty-note p{font-size:14px;line-height:1.35}}
   @media(max-width:720px){
     main{display:block}
@@ -243,8 +257,6 @@ aside h2{margin-bottom:8px}aside h3{margin:10px 0 6px}aside p{margin:6px 0;line-
   </div>
   <div class="board-visibility">
     <label class="check"><input id="show-title" type="checkbox"> Show title</label>
-    <label class="check"><input id="show-border" type="checkbox"> Decorative border</label>
-    <label class="check" title="Drag the compass on the map from the Board tab"><input id="show-compass" type="checkbox"> Compass rose</label>
     <label class="check"><input id="trackers" type="checkbox"> Train trackers</label>
     <label class="check"><input id="scoring" type="checkbox"> Scoring reference</label>
   </div>
@@ -259,19 +271,13 @@ aside h2{margin-bottom:8px}aside h3{margin:10px 0 6px}aside p{margin:6px 0;line-
     <span class="percent-box"><input id="element-scale-value" type="number" min="50" max="200" step="0.1" inputmode="decimal" aria-label="Elements percentage" title="50% to 200%"></span>
   </div>
 </section>
-<section class="background-section" aria-labelledby="background-label">
-  <div class="background-row">
-    <span id="background-label">Color</span>
-    <div class="background-options" role="group" aria-label="Background color">
-      <button type="button" data-background="#ffffff">White</button>
-      <button type="button" data-background="#fcf9f0">Ivory</button>
-      <button type="button" data-background="#eef3e8">Sage</button>
-      <button type="button" data-background="#e8f0f7">Blue</button>
-      <button type="button" id="custom-background">Custom</button>
-      <input id="map-background" type="color" value="#fcf9f0" aria-label="Choose custom background color" title="Choose custom background color">
-    </div>
+<section class="background-section" aria-label="Theme and map background">
+  <div class="theme-row">
+    <label for="theme">Theme</label>
+    <div class="theme-field"><select id="theme"></select></div>
   </div>
   <div id="terrain-controls" hidden>
+    <label class="check" hidden><input id="apply-map-theme" type="checkbox"> Apply theme to map</label>
     <div class="slider-row">
       <label for="terrain-opacity">Opacity</label>
       <input id="terrain-opacity" type="range" min="0" max="100" step="1" value="35">
@@ -345,26 +351,40 @@ aside h2{margin-bottom:8px}aside h3{margin:10px 0 6px}aside p{margin:6px 0;line-
         </div>
         <div class="lane-picker" id="lane-picker" role="group" aria-label="Lane to edit" hidden></div>
         <div class="track-row">
-          <label for="water-route" title="Required locomotives, up to 3 or the track length. Zero disables water.">Water</label>
-          <input id="water-route" type="range" min="0" max="3" step="1" value="0" title="Required locomotives, up to 3 or the track length. Zero disables water.">
-          <input id="locomotives" type="number" min="0" max="3" step="1" value="0" inputmode="numeric" aria-label="Water value" title="Required locomotives, up to 3 or the track length. Zero disables water.">
+          <div class="requirement-label">
+            <label for="water-route" title="Required locomotives, up to 3 or the track length. Zero disables ferries. A positive value turns off tunnels.">Ferries</label>
+            <button type="button" id="ferry-end" hidden aria-label="Swap ferry ends">
+              <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h14m-6-6 6 6-6 6"/></svg>
+            </button>
+          </div>
+          <input id="water-route" type="range" min="0" max="3" step="1" value="0" title="Required locomotives, up to 3 or the track length. Zero disables ferries. A positive value turns off tunnels.">
+          <input id="locomotives" type="number" min="0" max="3" step="1" value="0" inputmode="numeric" aria-label="Ferries value" title="Required locomotives, up to 3 or the track length. Zero disables ferries. A positive value turns off tunnels.">
         </div>
         <div class="track-row">
-          <label for="tunnel-route" title="Cards to draw. Zero disables tunnels.">Tunnel</label>
-          <input id="tunnel-route" type="range" min="0" max="6" step="1" value="0" title="Cards to draw. Zero disables tunnels.">
-          <input id="tunnel-draw" type="number" min="0" max="6" step="1" value="0" inputmode="numeric" aria-label="Tunnel value" title="Cards to draw. Zero disables tunnels.">
+          <div class="requirement-label">
+            <label for="tunnel-route" title="Cards to draw. Zero disables tunnels. A positive value turns off ferries.">Tunnel</label>
+            <button type="button" id="tunnel-end" hidden aria-label="Swap tunnel ends">
+              <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h14m-6-6 6 6-6 6"/></svg>
+            </button>
+          </div>
+          <input id="tunnel-route" type="range" min="0" max="6" step="1" value="0" title="Cards to draw. Zero disables tunnels. A positive value turns off ferries.">
+          <input id="tunnel-draw" type="number" min="0" max="6" step="1" value="0" inputmode="numeric" aria-label="Tunnel value" title="Cards to draw. Zero disables tunnels. A positive value turns off ferries.">
         </div>
-        <div id="bend-controls" class="track-row">
-          <label for="bend">Curve</label>
-          <input id="bend" type="range" min="-90" max="90" step="0.1" value="0">
-          <input id="bend-value" type="number" min="-90" max="90" step="0.1" aria-label="Curve value" title="Curve from −90 to 90">
+        <div id="bend-controls">
+          <div class="track-row">
+            <label for="bend">Curve</label>
+            <input id="bend" type="range" min="-90" max="90" step="0.1" value="0">
+            <input id="bend-value" type="number" min="-90" max="90" step="0.1" aria-label="Curve value" title="Curve from −90 to 90">
+          </div>
+          <div class="track-row">
+            <label for="counter">Counter</label>
+            <input id="counter" type="range" min="0" max="100" step="1" value="50" title="Move the length counter. Double-click to centre it.">
+            <span class="percent-box"><input id="counter-value" type="number" min="0" max="100" step="1" value="50" inputmode="numeric" aria-label="Counter position percentage"></span>
+          </div>
         </div>
         <div class="track-color">
           <span class="track-color-label" id="track-color-label">Color</span>
           <div class="track-palette" id="palette" role="group" aria-labelledby="track-color-label"></div>
-        </div>
-        <div id="track-actions" class="track-actions" hidden>
-          <button id="reset-route-badges" title="Restore automatic badge positions">Reset badges</button>
         </div>
       </div>
     </div>
@@ -390,10 +410,10 @@ aside h2{margin-bottom:8px}aside h3{margin:10px 0 6px}aside p{margin:6px 0;line-
     </div>
   </form>
   <div class="toolbar-buttons" role="group" aria-label="Ticket exports">
-    <button id="export-tickets" disabled title="Export printable Letter ticket sheets">Export tickets</button>
-    <button id="print-tickets" disabled title="Print Letter ticket sheets or save them as PDF">Print tickets</button>
+    <button id="export-tickets" disabled title="Export Letter sheets with ticket fronts and backs">Export tickets</button>
+    <button id="print-tickets" disabled title="Print double-sided at 100% on Letter paper. Flip on the long edge.">Print tickets</button>
   </div>
-  <details><summary>Printing and lamination</summary><p>Finished laminated size: 3.5 × 2.5 inches (88.9 × 63.5 mm, landscape). Paper inserts: 82.9 × 57.5 mm, leaving 3 mm of clear film on every side. Eight inserts per US Letter page; guides mark the paper cuts. Cut out the paper first, laminate with at least 6 mm between inserts, then trim the film to the finished size. Print at 100% / actual size; turn off headers and footers.</p></details>
+  <details><summary>Printing and lamination</summary><p>Print double-sided on US Letter portrait at 100% (actual size). Flip on the long edge and turn off headers and footers. Odd pages are fronts and even pages are backs. For fronts only, print odd pages single-sided.</p><p>Cut the eight 82.9 × 57.5 mm paper inserts along the front guides. Laminate with at least 6 mm between inserts. Trim to 88.9 × 63.5 mm (3.5 × 2.5 inches), leaving 3 mm of clear film on each side.</p></details>
 </div>
 </aside>
 <div class="main-content">
@@ -456,10 +476,41 @@ const BoardCore = (() => {
   const palette={red:'#d7262e',blue:'#0068c9',green:'#008548',yellow:'#b6a000',orange:'#e66b00',purple:'#8f2db8',black:'#15191e',white:'#cbd0d5',gray:'#929ca6'};
   const trackFill=color=>color==='gray'?'#e5e7ea':'white';
   const targets={1:9,2:36,3:20,4:16,5:10,6:9};
-  const emptyTerrain=()=>({type:'none',opacity:35,zoom:100,x:0,y:0});
+  // Shared print colours. Track colours and special route markings stay independent.
+  const themes={
+    heritage:{name:'Heritage',ink:'#194546',accent:'#b28345',paper:'#fcf9f0',inset:'#edf0e7',shade:'#eae6dc',grid:'#5b706c',A:'#166966',B:'#aa492b',caption:'#855c2a'},
+    midnight:{name:'Midnight',ink:'#192f54',accent:'#c99e59',paper:'#faf9f5',inset:'#e9eef6',shade:'#e2e8f0',grid:'#566987',A:'#285389',B:'#95552a',caption:'#805621'},
+    azure:{name:'Azure',ink:'#103e83',accent:'#188dd2',paper:'#f1f8ff',inset:'#daecff',shade:'#dbeafa',grid:'#446c99',A:'#164a9c',B:'#006979',caption:'#1262a2'},
+    western:{name:'Western',ink:'#502e20',accent:'#c36632',paper:'#fff3dc',inset:'#f5e4c9',shade:'#efddc6',grid:'#86654f',A:'#704323',B:'#ae4224',caption:'#98441e'},
+    alpine:{name:'Alpine',ink:'#124722',accent:'#579536',paper:'#f2faee',inset:'#dfeeda',shade:'#d9ebd1',grid:'#49734d',A:'#126033',B:'#76601a',caption:'#376628'},
+    royal:{name:'Royal',ink:'#681f34',accent:'#b48a36',paper:'#fffaf2',inset:'#f5e9e7',shade:'#efdfdc',grid:'#875b67',A:'#872749',B:'#855810',caption:'#805310'},
+    nordic:{name:'Nordic',ink:'#681b40',frame:'#603e86',accent:'#d56193',paper:'#fff5fa',inset:'#efe7f8',shade:'#efdfef',grid:'#785b89',A:'#624192',B:'#ae2e67',caption:'#912653'},
+    monochrome:{name:'Monochrome',ink:'#25282b',accent:'#858b90',paper:'#ffffff',inset:'#f1f2f3',shade:'#e5e7e9',grid:'#666b70',A:'#292c30',B:'#61676d',caption:'#484c50'}
+  };
+  const themeFor=board=>themes[board.theme]||themes.heritage;
+  // Elevation colours run from lowlands to peaks, regardless of the heights
+  // used by a particular map. Keep water and borders distinct from the land.
+  const terrainPalettes={
+    heritage:{water:'#bddfdf',shore:'#569397',land:'#ede8da',border:'#627664',region:'#8b9077',
+      heights:['#f4e8c9','#e8d6ac','#d9c093','#c7a67b','#af8a60']},
+    midnight:{water:'#b4cfe8',shore:'#507daa',land:'#ebebeb',border:'#506484',region:'#788da8',
+      heights:['#f5eedb','#dfdfd5','#c5cfd2','#a6b6c5','#8396b0']},
+    azure:{water:'#a2e2ef',shore:'#2286ad',land:'#e0ebfa',border:'#315391',region:'#547bb2',
+      heights:['#e0efff','#bedcff','#91bff5','#649ee1','#396fc2']},
+    western:{water:'#beddd9',shore:'#508b8e',land:'#efe5d3',border:'#8a5240',region:'#ac765c',
+      heights:['#f8e5bd','#edcc99','#e3af78','#d28d5d','#bc6f48']},
+    alpine:{water:'#aedbe3',shore:'#43868e',land:'#e2eedb',border:'#235735',region:'#568557',
+      heights:['#d3efbd','#b4dfa0','#89c47c','#60a462','#387849']},
+    royal:{water:'#c2d8df',shore:'#668e9c',land:'#f1e7da',border:'#88405a',region:'#aa7482',
+      heights:['#f8e8ce','#f1d3b8','#e4b3a5','#d59691','#b97881']},
+    nordic:{water:'#c2dff1',shore:'#668db4',land:'#f4eaf0',border:'#883b60',region:'#9a6687',
+      heights:['#f1e6f7','#e2d0f1','#d0b6e5','#b99bd7','#a27cbe']},
+    monochrome:{water:'#d5d5d5',shore:'#858585',land:'#eaeaea',border:'#565656',region:'#898989',
+      heights:['#f8f8f8','#e4e4e4','#cecece','#b2b2b2','#939393']}
+  };
+  const emptyTerrain=()=>({type:'none',applyTheme:true,opacity:35,zoom:100,x:0,y:0});
   const terrainState=board=>({...emptyTerrain(),...board.terrain});
-  const defaultCompass=()=>({x:.87,y:.73});
-  const empty=()=>({version:1,title:'MY TRAIN MAP',showTitle:false,showBorder:true,showCompass:true,compass:defaultCompass(),paper:'a3',orientation:'landscape',mapScale:100,elementScale:100,background:'#fcf9f0',terrain:emptyTerrain(),trackers:false,scoring:false,cities:[],routes:[],tickets:[]});
+  const empty=()=>({version:1,title:'MY TRAIN MAP',showTitle:false,titlePosition:null,paper:'a3',orientation:'landscape',mapScale:100,elementScale:100,theme:'heritage',background:themes.heritage.paper,terrain:emptyTerrain(),trackers:false,scoring:false,cities:[],routes:[],tickets:[]});
   const terrainZoomFromSlider=v=>v<=50?50+v:100+(v-50)*4;
   const terrainSliderFromZoom=z=>z<=100?z-50:50+(z-100)/4;
   const svgTags=new Set(['svg','g','defs','path','rect','circle','ellipse','line','polyline','polygon','clipPath','linearGradient','radialGradient','stop','text','tspan','title','desc']);
@@ -491,15 +542,70 @@ const BoardCore = (() => {
     const nodes=input.nodes.map(n=>clean(n)).filter(Boolean);if(!drawings)throw Error('No supported vector artwork was found in that SVG.');
     return {name:String(input.name||'Background.svg').slice(0,140),x:input.x,y:input.y,width:input.width,height:input.height,nodes};
   }
+  // Cache only the current rendering for each asset. Saved SVG nodes always
+  // retain their original paint, even after several theme changes.
   const svgAssetCache=new WeakMap();
-  function svgAssetMarkup(asset){
+  function assetInfo(asset){
     if(svgAssetCache.has(asset))return svgAssetCache.get(asset);
-    const e=escape;
-    function render(node){
-      const attrs=Object.entries(node.attrs).map(([key,value])=>`${key}="${e(key==='id'?'uploaded-'+value:value.replace(/url\(#([^)]+)\)/g,'url(#uploaded-$1)'))}"`).join(' ');
-      return `<${node.tag}${attrs?' '+attrs:''}>${e(node.text||'')}${(node.children||[]).map(render).join('')}</${node.tag}>`;
+    const ids=new Set();
+    function visit(node){
+      if(node.attrs.id)ids.add(node.attrs.id);
+      node.children?.forEach(visit);
     }
-    const markup=asset.nodes.map(render).join('');svgAssetCache.set(asset,markup);return markup;
+    asset.nodes.forEach(visit);
+    // Older projects can contain an inland SVG with elevation-above-Nm IDs.
+    const bands=[...ids].filter(id=>/^elevation-(?:above-)?\d+m$/.test(id));
+    const height=id=>Number(id.match(/\d+/)[0]);
+    bands.sort((a,b)=>height(a)-height(b));
+    const coastal=ids.has('oceans')&&(ids.has('land')||ids.has('elevation'));
+    const inland=ids.has('elevation')&&bands.length>0&&ids.has('rivers')&&ids.has('lakes');
+    const supported=coastal||inland;
+    const info={supported,bands};
+    svgAssetCache.set(asset,info);
+    return info;
+  }
+  const supportsMapTheme=asset=>!!asset&&assetInfo(asset).supported;
+  function layerPaints(colors,bands){
+    const {water,shore,land,border,region,heights}=colors;
+    const paints=new Map([
+      ['oceans',{fill:water}],['lakes',{fill:water,stroke:shore}],
+      ['coastlines',{stroke:shore}],['rivers',{stroke:shore}],
+      ['land',{fill:land}],['elevation',{fill:heights[0]}],
+      ['boundaries',{stroke:border}]
+    ]);
+    for(const id of ['provinces','regional-boundaries','state-province-boundaries'])paints.set(id,{stroke:region});
+    bands.forEach((id,i)=>{
+      // Blend extra elevation bands between the theme's fixed colour stops.
+      const level=(i+1)*(heights.length-1)/bands.length;
+      const lower=heights[Math.floor(level)],upper=heights[Math.ceil(level)];
+      const fraction=level-Math.floor(level);
+      const fill=lower===upper?lower:'#'+[1,3,5].map(channel=>{
+        const a=parseInt(lower.slice(channel,channel+2),16);
+        const b=parseInt(upper.slice(channel,channel+2),16);
+        return Math.round(a+(b-a)*fraction).toString(16).padStart(2,'0');
+      }).join('');
+      paints.set(id,{fill});
+    });
+    return paints;
+  }
+  function svgAssetMarkup(asset,theme){
+    const info=assetInfo(asset);
+    const colors=theme&&info.supported?terrainPalettes[theme]:null;
+    if(info.markup&&info.colors===colors)return info.markup;
+    const paints=colors?layerPaints(colors,info.bands):null;
+    function render(node,inherited){
+      const paint=paints?.get(node.attrs.id)??inherited;
+      const attrs=Object.entries(node.attrs).map(([key,value])=>{
+        if((key==='fill'||key==='stroke')&&paint?.[key]&&!/^(none|transparent|url\()/i.test(value))value=paint[key];
+        const safe=key==='id'?'uploaded-'+value:value.replace(/url\(#([^)]+)\)/g,'url(#uploaded-$1)');
+        return `${key}="${escape(safe)}"`;
+      }).join(' ');
+      const children=(node.children||[]).map(child=>render(child,paint)).join('');
+      return `<${node.tag}${attrs?' '+attrs:''}>${escape(node.text||'')}${children}</${node.tag}>`;
+    }
+    info.markup=asset.nodes.map(node=>render(node)).join('');
+    info.colors=colors;
+    return info.markup;
   }
   function terrainPlacement(board){
     const p=size(board),state=terrainState(board),asset=state.asset;
@@ -509,7 +615,7 @@ const BoardCore = (() => {
   function terrainMarkup(board){
     const state=terrainState(board);if(state.type==='none'||!state.asset)return '';
     const t=terrainPlacement(board);
-    return `<g id="terrain-background" opacity="${state.opacity/100}" pointer-events="none"><g transform="translate(${t.x} ${t.y}) scale(${t.scale}) translate(${-t.sourceX} ${-t.sourceY})">${svgAssetMarkup(state.asset)}</g></g>`;
+    return `<g id="terrain-background" opacity="${state.opacity/100}" pointer-events="none"><g transform="translate(${t.x} ${t.y}) scale(${t.scale}) translate(${-t.sourceX} ${-t.sourceY})">${svgAssetMarkup(state.asset,state.applyTheme?(board.theme||'heritage'):null)}</g></g>`;
   }
   const details=board=>(board.elementScale??100)/100;
   const cityNameLines=name=>name.split(/\\n|\r\n?|\n/).map(line=>line.trim()).filter(Boolean);
@@ -518,9 +624,9 @@ const BoardCore = (() => {
     const lines=cityNameLines(name),lineHeight=4*scale;
     return {lines,lineHeight,width:Math.max(5,...lines.map(line=>[...line].reduce((w,c)=>w+("iljI' .".includes(c)?1.2:"MWwm".includes(c)?3.3:/[A-Z]/.test(c)?2.77:2.04),0)))*scale,height:Math.max(1,lines.length)*lineHeight};
   }
-  const trackerTop=board=>board.showTitle!==false&&!board.showBorder?19:6;
+  const trackerTop=6,trackerBottom=trackerTop+4*6.4+4.8;
   function mapArea(board,paper=size(board)){
-    return {left:.5,right:paper.width-.5,top:board.trackers?trackerTop(board)+4*6.4+4.8+.5:board.showTitle!==false&&!board.showBorder?16:6,bottom:board.scoring?paper.height-11:paper.height-.5};
+    return {left:.5,right:paper.width-.5,top:board.trackers?trackerBottom+.5:6,bottom:board.scoring?paper.height-11:paper.height-.5};
   }
   function cityBounds(board,paper=size(board)){
     const a=mapArea(board,paper),radius=2.725*details(board);
@@ -561,20 +667,24 @@ const BoardCore = (() => {
     }
     bendTracks(board,route,best);
   }
-  const emptyLane=()=>({water:false,locomotives:0,tunnel:false,tunnelDraw:0});
+  const emptyLane=()=>({water:false,locomotives:0,ferryEnd:'from',tunnel:false,tunnelDraw:0,tunnelEnd:'from'});
   function setTrackCount(board,r,count,newId){
     if(!board.routes.includes(r)||!Number.isInteger(count)||count<1||count>3)throw Error('Choose one, two, or three tracks.');
     const group=peers(board,r);
     if(board.routes.length+Math.max(0,count-group.length)>1000)throw Error('Maximum of 1,000 routes reached.');
     if(group.length<count){
-      const {from,to,connectionId,connectionSlot,color,length,bend}=r;
-      for(let i=group.length;i<count;i++)board.routes.push({id:newId(),from,to,connectionId,connectionSlot,color,length,bend,...emptyLane()});
+      const {from,to,connectionId,connectionSlot,color,length,bend,counterPosition=50}=r;
+      for(let i=group.length;i<count;i++)board.routes.push({id:newId(),from,to,connectionId,connectionSlot,color,length,bend,counterPosition,...emptyLane()});
     }
     else if(group.length>count){const keep=new Set([r,...group.filter(p=>p!==r).slice(0,count-1)]);board.routes=board.routes.filter(p=>!group.includes(p)||keep.has(p));}
   }
   function bendTracks(board,r,bend){
     bend=Math.max(-90,Math.min(90,bend));
     for(const p of peers(board,r))p.bend=bend*(p.from===r.from?1:-1);
+  }
+  function setCounterPosition(board,r,value){
+    if(!Number.isInteger(value)||value<0||value>100)throw Error('Counter position must be from 0 to 100.');
+    for(const lane of peers(board,r))lane.counterPosition=lane.from===r.from?value:100-value;
   }
   function setLength(board,r,length){
     if(!Number.isInteger(length)||length<1||length>999)throw Error('Enter a whole number from 1 to 999.');
@@ -591,7 +701,7 @@ const BoardCore = (() => {
     // shrinking. If towns were moved to new edges, fit those edits as well.
     for(const c of board.cities){const dx=Math.abs(c.x-oldCenter.x),dy=Math.abs(c.y-oldCenter.y);if(dx)scale=Math.min(scale,(newBounds.right-newBounds.left)/2/dx);if(dy)scale=Math.min(scale,(newBounds.bottom-newBounds.top)/2/dy);}
     for(const c of board.cities){c.x=newCenter.x+(c.x-oldCenter.x)*scale;c.y=newCenter.y+(c.y-oldCenter.y)*scale;if(Number.isFinite(c.labelDX))c.labelDX*=scale;if(Number.isFinite(c.labelDY))c.labelDY*=scale;}
-    for(const r of board.routes){r.bend=Math.max(-90,Math.min(90,r.bend*scale));if(r.badgeOffsets)r.badgeOffsets=scaledBadgeOffsets(r.badgeOffsets,scale);}
+    for(const r of board.routes){r.bend=Math.max(-90,Math.min(90,r.bend*scale));}
     board.paper=paper;board.orientation=orientation;
     if(board.terrain){board.terrain.x*=after.width/before.width;board.terrain.y*=after.height/before.height;}
   }
@@ -604,33 +714,35 @@ const BoardCore = (() => {
     const center={x:(Math.min(...xs)+Math.max(...xs))/2,y:(Math.min(...ys)+Math.max(...ys))/2};
     const actual=target,factor=actual/base;
     board.cities=source.cities.map(c=>({...c,x:center.x+(c.x-center.x)*factor,y:center.y+(c.y-center.y)*factor,...(Number.isFinite(c.labelDX)?{labelDX:c.labelDX*factor,labelDY:c.labelDY*factor}:{})}));
-    board.routes=source.routes.map(r=>({...r,bend:Math.max(-90,Math.min(90,r.bend*factor)),...(r.badgeOffsets?{badgeOffsets:scaledBadgeOffsets(r.badgeOffsets,factor)}:{})}));
+    board.routes=source.routes.map(r=>({...r,bend:Math.max(-90,Math.min(90,r.bend*factor))}));
     board.mapScale=actual;return actual;
   }
   function validate(input){
     if(!input||!Array.isArray(input.cities)||!Array.isArray(input.routes))throw Error('This file must contain cities and routes arrays.');
     if(input.cities.length>200||input.routes.length>1000)throw Error('Maximum project size: 200 cities and 1,000 routes.');
+    const theme=input.theme??'heritage';
+    if(typeof theme!=='string'||!Object.hasOwn(themes,theme))throw Error('Unknown board theme.');
     if(input.background!==undefined&&(typeof input.background!=='string'||!/^#[0-9a-f]{6}$/i.test(input.background)))throw Error('Map background must be a six-digit hex color.');
     if(input.paper!==undefined&&!Object.hasOwn(paperSizes,input.paper))throw Error('Unsupported map paper size.');
     if(input.orientation!==undefined&&!['landscape','portrait'].includes(input.orientation))throw Error('Unsupported map orientation.');
     if(input.mapScale!==undefined&&(!Number.isFinite(input.mapScale)||input.mapScale<25||input.mapScale>200))throw Error('Invalid map scale.');
     if(input.elementScale!==undefined&&(!Number.isFinite(input.elementScale)||input.elementScale<50||input.elementScale>200))throw Error('Element size must be between 50% and 200%.');
-    for(const key of ['showTitle','showBorder','showCompass']){
-      if(input[key]!==undefined&&typeof input[key]!=='boolean')throw Error(key+' must be true or false.');
-    }
-    const compass=input.compass??defaultCompass();
-    if(![compass.x,compass.y].every(v=>Number.isFinite(v)&&v>=0&&v<=1))throw Error('Invalid compass position.');
-    // Keep older projects unframed and preserve their existing artwork.
-    const board={version:1,title:String(input.title||'MY TRAIN MAP').slice(0,65),showTitle:input.showTitle!==false,showBorder:input.showBorder===true,showCompass:input.showCompass===true,compass:{x:compass.x,y:compass.y},paper:input.paper||'a3',orientation:input.orientation||'landscape',mapScale:input.mapScale??100,elementScale:input.elementScale??100,background:input.background||'#eef3e8',terrain:emptyTerrain(),trackers:input.trackers!==false,scoring:input.scoring!==false,cities:[],routes:[],tickets:[]};
+    if(input.showTitle!==undefined&&typeof input.showTitle!=='boolean')throw Error('Show title must be true or false.');
+    const pos=input.titlePosition;
+    if(pos!=null&&![pos.x,pos.y].every(v=>Number.isFinite(v)&&v>=0&&v<=1))throw Error('Invalid title position.');
+    const board={version:1,title:String(input.title||'MY TRAIN MAP').slice(0,65),showTitle:input.showTitle!==false,titlePosition:pos?{x:pos.x,y:pos.y}:null,paper:input.paper||'a3',orientation:input.orientation||'landscape',mapScale:input.mapScale??100,elementScale:input.elementScale??100,theme,background:input.background||themes[theme].paper,terrain:emptyTerrain(),trackers:input.trackers!==false,scoring:input.scoring!==false,cities:[],routes:[],tickets:[]};
     const {width,height}=size(board);
     if(input.terrain!==undefined){
       if(!input.terrain||typeof input.terrain!=='object'||Array.isArray(input.terrain))throw Error('Invalid background layer.');
       const t={...emptyTerrain(),...input.terrain};
+      if(typeof t.applyTheme!=='boolean')throw Error('Apply theme to map must be true or false.');
       if(!['none','uploaded'].includes(t.type)||!Number.isFinite(t.opacity)||t.opacity<0||t.opacity>100||!Number.isFinite(t.zoom)||t.zoom<50||t.zoom>300||!Number.isFinite(t.x)||!Number.isFinite(t.y)||Math.abs(t.x)>100*(width+height)||Math.abs(t.y)>100*(width+height))throw Error('Invalid background position, opacity, or zoom.');
       const asset=t.asset===undefined?null:cleanSvgAsset(t.asset);
       if(t.type==='uploaded'&&!asset)throw Error('The project is missing its uploaded SVG.');
-      board.terrain={type:t.type,opacity:t.opacity,zoom:t.zoom,x:t.x,y:t.y,...(asset?{asset}:{})};
+      board.terrain={type:t.type,applyTheme:t.applyTheme,opacity:t.opacity,zoom:t.zoom,x:t.x,y:t.y,...(asset?{asset}:{})};
     }
+    // Update the former Alpine paper only on plain boards.
+    if(theme==='alpine'&&!board.terrain.asset&&board.background==='#fffdf1')board.background=themes.alpine.paper;
     const ids=new Set(),routeIds=new Set();
     for(const c of input.cities){
       if(!c||typeof c.id!=='string'||!c.id||c.id.length>100||ids.has(c.id)||typeof c.name!=='string'||!cityNameText(c.name.trim().slice(0,60))||!Number.isFinite(c.x)||!Number.isFinite(c.y))throw Error('A city is missing a unique ID, a name, or valid coordinates.');
@@ -645,21 +757,18 @@ const BoardCore = (() => {
     for(const r of input.routes){
       if(!r||typeof r.id!=='string'||!r.id||r.id.length>150||routeIds.has(r.id)||!ids.has(r.from)||!ids.has(r.to)||r.from===r.to||!Object.hasOwn(palette,r.color)||!Number.isInteger(r.length)||r.length<1||r.length>999||!Number.isFinite(r.bend??0)||Math.abs(r.bend??0)>90)throw Error('A route has invalid endpoints, color, length, curve, or ID.');
       const water=r.water??false,tunnel=r.tunnel??false,locomotives=r.locomotives??(water?1:0),tunnelDraw=r.tunnelDraw??(tunnel?3:0);
-      if(typeof water!=='boolean'||typeof tunnel!=='boolean'||!Number.isInteger(locomotives)||locomotives<0||locomotives>r.length||!Number.isInteger(tunnelDraw)||tunnelDraw<0||tunnelDraw>99)throw Error('Invalid water-route or tunnel requirements.');
-      const route={id:r.id,from:r.from,to:r.to,color:r.color,length:r.length,bend:r.bend||0,water:water&&locomotives>0,locomotives:water?locomotives:0,tunnel:tunnel&&tunnelDraw>0,tunnelDraw:tunnel?tunnelDraw:0};
+      if(typeof water!=='boolean'||typeof tunnel!=='boolean'||!Number.isInteger(locomotives)||locomotives<0||locomotives>r.length||!Number.isInteger(tunnelDraw)||tunnelDraw<0||tunnelDraw>99)throw Error('Invalid ferry or tunnel requirements.');
+      const counterPosition=r.counterPosition??50;
+      // Old tunnel pills stored an offset along the lane from its midpoint.
+      const ferryEnd=r.ferryEnd??'from',tunnelEnd=r.tunnelEnd??(r.badgeOffsets?.tunnel?.along>0?'to':'from');
+      if(![ferryEnd,tunnelEnd].every(end=>end==='from'||end==='to'))throw Error('Invalid route marker end.');
+      const isTunnel=tunnel&&tunnelDraw>0,isFerry=!isTunnel&&water&&locomotives>0;
+      const route={id:r.id,from:r.from,to:r.to,color:r.color,length:r.length,bend:r.bend||0,counterPosition,
+        water:isFerry,locomotives:isFerry?locomotives:0,ferryEnd,tunnel:isTunnel,tunnelDraw:isTunnel?tunnelDraw:0,tunnelEnd};
       if(r.connectionSlot===1||r.connectionSlot===2)route.connectionSlot=r.connectionSlot;
       if(r.connectionId!==undefined){
         if(typeof r.connectionId!=='string'||!r.connectionId||r.connectionId.length>150)throw Error('Invalid connection ID.');
         route.connectionId=r.connectionId;
-      }
-      if(r.badgeOffsets!==undefined){
-        if(!r.badgeOffsets||typeof r.badgeOffsets!=='object'||Array.isArray(r.badgeOffsets))throw Error('Invalid special badge offsets.');
-        route.badgeOffsets={};
-        for(const kind of Object.keys(r.badgeOffsets)){
-          const offset=r.badgeOffsets[kind];
-          if(!['locomotive','tunnel'].includes(kind)||!offset||!Number.isFinite(offset.along)||!Number.isFinite(offset.normal)||Math.abs(offset.along)>100*(width+height)||Math.abs(offset.normal)>100*(width+height))throw Error('Invalid special badge offsets.');
-          route.badgeOffsets[kind]={along:offset.along,normal:offset.normal};
-        }
       }
       routeIds.add(r.id);board.routes.push(route);
     }
@@ -682,13 +791,12 @@ const BoardCore = (() => {
       let slot=r.connectionSlot||1;
       if(used.has(slot)){slot=1;while(used.has(slot))slot++;}
       used.add(slot);
-      bendTracks(board,r,r.bend);setLength(board,r,r.length);
+      bendTracks(board,r,r.bend);setLength(board,r,r.length);setCounterPosition(board,r,r.counterPosition);
       for(const lane of peers(board,r)){lane.connectionSlot=slot;aligned.add(lane.id);}
     }
     return board;
   }
   function geometry(board,r){
-    const {width,height}=size(board);
     const s=details(board);
     const a=board.cities.find(c=>c.id===r.from),b=board.cities.find(c=>c.id===r.to);
     const dx=b.x-a.x,dy=b.y-a.y,dist=Math.hypot(dx,dy)||1,nx=-dy/dist,ny=dx/dist;
@@ -745,7 +853,7 @@ const BoardCore = (() => {
       return {start,end,t0,t1,d:pathBetween(t0,t1)};
     }
     const outer=trimmed(3.7*s),inner=trimmed(4.3*s);
-    return {a,b,nx,ny,curve,cx,cy,point,basePoint,velocity,parallelPoint,derivative,laneOffset,start:outer.start,end:outer.end,d:outer.d,innerD:inner.d};
+    return {a,b,nx,ny,curve,cx,cy,point,basePoint,velocity,parallelPoint,derivative,laneOffset,start:outer.start,end:outer.end,d:outer.d,outerStart:outer.t0,outerEnd:outer.t1,innerD:inner.d,innerStart:inner.t0,innerEnd:inner.t1};
   }
   function nearestParameter(g,p){
     let t=.5,best=Infinity;
@@ -757,13 +865,16 @@ const BoardCore = (() => {
     return Math.max(-90,Math.min(90,initialBend+displacement/(2*t*(1-t))));
   }
   const rectHit=(x,y,rect,pad=0)=>x>rect.x-pad&&x<rect.x+rect.w+pad&&y>rect.y-pad&&y<rect.y+rect.h+pad;
-  function countBadge(board,r){
-    const group=peers(board,r);
-    // Keep one fixed-size count on a real lane: middle for triples, first for
-    // doubles. The representative lane also owns the badge's edit/drag target.
-    const track=group[Math.floor((group.length-1)/2)];
-    const tunnel=group.some(p=>p.tunnel);
-    return {id:r.id,trackId:track.id,color:track.color,tunnel,...geometry(board,track).point(.5),radius:(tunnel?3.2:2.7)*details(board)};
+  function countBadge(board,r,geometries){
+    const group=peers(board,r),s=details(board);
+    // One shared counter on the first of two lanes or the middle of three.
+    const track=group[Math.floor((group.length-1)/2)],tunnel=group.some(p=>p.tunnel);
+    const g=geometries?.get(track.id)??geometry(board,track);
+    // Measure the whole visible lane by arc length, including asymmetric bends.
+    const guide=laneGuide(g,s,g.outerStart,g.outerEnd);
+    const fraction=(track.counterPosition??50)/100;
+    const position=guide.at((guide.before+guide.after)*fraction-guide.before);
+    return {id:r.id,trackId:track.id,color:track.color,tunnel,...position,radius:(tunnel?3.2:2.7)*s};
   }
   function badgeMarkup(board,n,editable=false){
     const r=board.routes.find(r=>r.id===n.id),e=escape,x=n.x.toFixed(3),y=n.y.toFixed(3);
@@ -774,52 +885,10 @@ const BoardCore = (() => {
     const ink=n.color==='white'?'#626c75':palette[n.color];
     return s+`<text id="route-${e(r.id)}-length" class="route-number" x="${x}" y="${y}" dominant-baseline="central" style="fill:${ink};stroke:none;font-size:${size}px">${r.length}</text></g>`;
   }
-  function scaledBadgeOffsets(offsets,factor){return Object.fromEntries(Object.entries(offsets).map(([kind,p])=>[kind,{along:p.along*factor,normal:p.normal*factor}]));}
-  function badgeFrame(board,r){
-    const g=geometry(board,r),v=g.derivative(.5),speed=Math.hypot(v.x,v.y)||1;
-    return {g,origin:g.point(.5),tangent:{x:v.x/speed,y:v.y/speed},normal:{x:-v.y/speed,y:v.x/speed}};
-  }
-  function moveRouteBadge(board,r,kind,position){
-    if(!['locomotive','tunnel'].includes(kind)||!Number.isFinite(position.x)||!Number.isFinite(position.y))throw Error('Invalid badge position.');
-    const f=badgeFrame(board,r),dx=position.x-f.origin.x,dy=position.y-f.origin.y;
-    r.badgeOffsets={...(r.badgeOffsets||{}),[kind]:{along:dx*f.tangent.x+dy*f.tangent.y,normal:dx*f.normal.x+dy*f.normal.y}};
-  }
-  // Find the part of the lane under a manually moved group, including on
-  // asymmetric bends where the midpoint tangent no longer describes it.
-  function badgeAnchor(g,b){
-    function distance(t){
-      const p=g.point(t);
-      return (p.x-b.x)**2+(p.y-b.y)**2;
-    }
-    let best=0;
-    for(let i=1;i<=32;i++)if(distance(i/32)<distance(best/32))best=i;
-    let lo=Math.max(0,(best-1)/32),hi=Math.min(1,(best+1)/32);
-    for(let i=0;i<28;i++){
-      const a=(2*lo+hi)/3,c=(lo+2*hi)/3;
-      if(distance(a)<distance(c))hi=c;else lo=a;
-    }
-    return (lo+hi)/2;
-  }
-  // A parallel curve folds back on itself if the inside offset exceeds the
-  // tightest radius of the quadratic. Limit that offset before sampling.
-  function safeBadgeOffset(g,offset,s){
-    const a=g.velocity(0),b=g.velocity(1),dx=b.x-a.x,dy=b.y-a.y;
-    const cross=a.x*dy-a.y*dx;
-    if(cross*offset<=0)return offset;
-    const t=Math.min(1,Math.max(0,-(a.x*dx+a.y*dy)/(dx*dx+dy*dy)));
-    const radius=Math.hypot(a.x+t*dx,a.y+t*dy)**3/Math.abs(cross);
-    return Math.sign(offset)*Math.min(Math.abs(offset),Math.max(0,radius-1.5*s));
-  }
-  // Flatten a parallel of the actual lane. Distances are signed arc lengths
-  // from the anchor, so capsule lengths and gaps stay constant through a bend.
-  function badgeGuide(g,anchor,offset,s){
-    const safe=safeBadgeOffset(g,offset,s);
-    const center=g.parallelPoint(anchor,offset),actual=g.parallelPoint(anchor,safe);
-    function point(t){
-      const p=g.parallelPoint(t,safe);
-      return {x:p.x+center.x-actual.x,y:p.y+center.y-actual.y};
-    }
-    const nodes=[{...point(0),d:0}];
+  // Measure distances along the actual lane, including its offset on a bend.
+  function laneGuide(g,s,start,end){
+    const point=g.point,anchor=.5;
+    const nodes=[{...point(start),d:0}];
     function append(t0,t1,end,depth=0){
       const start=nodes[nodes.length-1],tm=(t0+t1)/2,mid=point(tm);
       const error=Math.hypot(mid.x-(start.x+end.x)/2,mid.y-(start.y+end.y)/2);
@@ -831,11 +900,10 @@ const BoardCore = (() => {
         if(length>1e-9)nodes.push({...end,d:start.d+length});
       }
     }
-    append(0,anchor,point(anchor));
+    append(start,anchor,point(anchor));
     const zero=nodes[nodes.length-1].d;
-    append(anchor,1,point(1));
+    append(anchor,end,point(end));
     for(const p of nodes)p.d-=zero;
-    // Continue along the end tangent for groups wider than a short track.
     function at(d){
       if(nodes.length===1)return {x:nodes[0].x+d,y:nodes[0].y};
       let i=1;
@@ -844,270 +912,205 @@ const BoardCore = (() => {
       return {x:a.x+u*(b.x-a.x),y:a.y+u*(b.y-a.y)};
     }
     const segment=(start,end)=>[at(start),...nodes.filter(p=>p.d>start&&p.d<end),at(end)];
-    return {at,segment};
+    return {at,segment,before:zero,after:nodes[nodes.length-1].d};
   }
-  function curvedBadge(board,b,g,along,normal,guide){
-    const s=details(board);
-    let anchor=.5;
-    if(!guide){
-      // Keep the saved drag position, using the tangent at its nearest point.
-      anchor=badgeAnchor(g,b);
-      const v=g.velocity(anchor),speed=Math.hypot(v.x,v.y)||1,base=g.basePoint(anchor);
-      normal=((b.y-base.y)*v.x-(b.x-base.x)*v.y)/speed;
-      guide=badgeGuide(g,anchor,normal,s);
-      along=0;
-    }
-    const origin=guide.at(along);
-    const tunnel=b.kind==='tunnel',count=tunnel?1:b.count;
-    const pills=[],rows=Math.ceil(count/3);
-    const diameter=tunnel?b.height:1.9*s;
-    let halfWidth=0,halfHeight=0;
-    // Round stroke caps contribute half a stroke width at each end.
-    const halfStroke=((tunnel?b.width:6*s)-diameter)/2;
-    for(let row=0;row<rows;row++){
-      const columns=Math.min(3,count-3*row),shift=(row-(rows-1)/2)*3*s;
-      const path=shift?badgeGuide(g,anchor,normal+shift,s):guide;
-      for(let i=0;i<columns;i++){
-        const d=along+(i-(columns-1)/2)*7.25*s;
-        const points=path.segment(d-halfStroke,d+halfStroke);
-        const coords=points.map(p=>{
-          const x=p.x-origin.x,y=p.y-origin.y;
-          halfWidth=Math.max(halfWidth,Math.abs(x)+diameter/2);
-          halfHeight=Math.max(halfHeight,Math.abs(y)+diameter/2);
-          return x.toFixed(3)+' '+y.toFixed(3);
-        });
-        pills.push('M '+coords.join(' L '));
-      }
-    }
-    return {...b,pills,diameter,width:2*halfWidth,height:2*halfHeight};
-  }
-  function ferryMarkup(b,s,editable){
-    let out=`<g transform="translate(${b.x} ${b.y})" fill="none" stroke-linecap="round" stroke-linejoin="round">`;
-    for(const d of b.pills){
-      if(editable)out+=`<path d="${d}" stroke="transparent" stroke-width="${4.2*s}"/>`;
-      out+=`<path d="${d}" stroke="white" stroke-width="${2.22*s}"/><path class="locomotive-badge-shape" d="${d}" stroke="#087fce" stroke-width="${1.58*s}"/>`;
+  // Keep dashes at their chosen end even when the counter passes over them.
+  function ferryMarkup(r,g,s,hasCounter){
+    const count=r.locomotives||1,atTo=r.ferryEnd==='to';
+    const guide=laneGuide(g,s,g.innerStart,g.innerEnd);
+    const length=atTo?guide.after:guide.before;
+    const pitch=4.4,span=count*pitch-1;
+    const reserve=(r.length<10?1.5:2.2)*s;
+    const room=hasCounter?Math.max(length-reserve,Math.min(length,(span+.6)*.4*s)):Math.max(length,.8*(guide.before+guide.after));
+    const scale=Math.min(s,room/(span+.6));
+    const width=Math.min(1.12*s,1.6*scale),dash=3.4*scale-width;
+    let out=`<g class="ferry-dashes" stroke="#54b9ed" stroke-width="${width}" stroke-linecap="round" pointer-events="none">`;
+    for(let i=0;i<count;i++){
+      const inset=(.6+i*pitch)*scale+width/2;
+      const start=atTo?guide.after-inset-dash:-guide.before+inset;
+      const points=guide.segment(start,start+dash);
+      const d=points.map(p=>p.x.toFixed(3)+' '+p.y.toFixed(3)).join(' L ');
+      out+=`<path d="M ${d}"/>`;
     }
     return out+'</g>';
   }
-  function routeBadges(board,r){
-    const s=details(board),requirements=[];
-    if(r.water){
-      const count=r.locomotives||1;
-      requirements.push({kind:'locomotive',count,width:(6+(Math.min(count,3)-1)*7.25)*s});
+  function tunnelMarkup(r,g,s,counter){
+    const count=r.tunnelDraw,atTo=r.tunnelEnd==='to';
+    const guide=laneGuide(g,s,g.innerStart,g.innerEnd);
+    const length=guide.before+guide.after;
+    // Keep the marks the same size as the lane scales. Tighten the spacing
+    // or continue beyond the counter when the selected end is too short.
+    const fraction=(r.counterPosition??50)/100;
+    const center=(length+1.2*s)*(atTo?1-fraction:fraction)-.6*s;
+    const pitch=2.1*s,minPitch=1.65*s;
+    const gap=counter?Math.min(counter.radius,length*.32,Math.max(1.4*s,(length-count*minPitch)/2)):0;
+    const before=counter?Math.max(0,center-gap):length;
+    const after=counter?Math.max(0,length-center-gap):0;
+    let first=count,step=Math.min(pitch,before/count);
+    if(step<minPitch&&after>0){
+      for(let n=count-1;n>=0;n--){
+        const fit=Math.min(pitch,n?before/n:Infinity,after/(count-n));
+        if(fit>step){first=n;step=fit;}
+        if(step===pitch)break;
+      }
     }
-    if(r.tunnel&&(r.tunnelDraw||3)!==3)requirements.push({kind:'tunnel',text:String(r.tunnelDraw),width:Math.max(6.4,String(r.tunnelDraw).length*1.6+3)*s,height:4.4*s});
-    if(!requirements.length)return [];
-    const f=badgeFrame(board,r);
-    const group=peers(board,r),index=group.indexOf(r);
-    // Put each outer lane's badges on its own side, even for reversed endpoints.
-    const side=group.length===1?-1:(index===group.length-1?1:-1)*(r.from<r.to?1:-1);
-    const edge=Math.max(...group.map(p=>{
-      const pt=geometry(board,p).point(.5);
-      return side*((pt.x-f.origin.x)*f.normal.x+(pt.y-f.origin.y)*f.normal.y);
-    }));
-    const tier=Math.min(index,group.length-1-index);
-    const distance=edge+(requirements.length===1&&r.water?5.2:6.5)*s+tier*7*s;
-    const total=requirements.reduce((sum,b)=>sum+b.width,0)+(requirements.length-1)*1.8*s;
-    // Space a nonstandard tunnel count along the same guide as its ferries.
-    const normal=f.g.laneOffset+side*distance;
-    const guide=requirements.some(b=>!r.badgeOffsets?.[b.kind])
-      ?badgeGuide(f.g,.5,normal,s):null;
-    let cursor=-total/2;
-    return requirements.map(b=>{
-      const along=cursor+b.width/2;
-      cursor+=b.width+1.8*s;
-      const saved=r.badgeOffsets?.[b.kind];
-      const offset=saved||{along,normal:side*distance};
-      const center=!saved&&guide?guide.at(along):{
-        x:f.origin.x+f.tangent.x*offset.along+f.normal.x*offset.normal,
-        y:f.origin.y+f.tangent.y*offset.along+f.normal.y*offset.normal
-      };
-      const badge={...b,...center};
-      return curvedBadge(board,badge,f.g,along,normal,saved?null:guide);
-    });
+    const inset=Math.min(.8*s,length/2);
+    let out='<g class="tunnel-marks" stroke="#842044" stroke-width=".32" stroke-linecap="round" fill="none" pointer-events="none">';
+    for(let i=0;i<count;i++){
+      const distance=i<first?(i+.5)*step:length-after+(i-first+.5)*step;
+      const d=Math.max(inset,Math.min(length-inset,distance));
+      const p=guide.at(atTo?guide.after-d:d-guide.before);
+      out+=`<path transform="translate(${p.x.toFixed(3)} ${p.y.toFixed(3)}) scale(${s.toFixed(4)})" d="M0 -.6V.6M-.52 -.3L.52 .3M-.52 .3L.52 -.3"/>`;
+    }
+    return out+'</g>';
   }
   function burstPoints(x,y,radius,inner=radius*.78){return Array.from({length:24},(_,i)=>{const angle=-Math.PI/2+i*Math.PI/12,r=i%2?inner:radius;return `${(x+Math.cos(angle)*r).toFixed(3)},${(y+Math.sin(angle)*r).toFixed(3)}`;}).join(' ');}
   function countShape(n,radius,fill,className){
     return n.tunnel?`<polygon class="${className}" points="${burstPoints(n.x,n.y,radius)}" fill="${fill}" stroke="none"/>`:`<circle class="${className}" cx="${n.x.toFixed(3)}" cy="${n.y.toFixed(3)}" r="${radius.toFixed(3)}" fill="${fill}" stroke="none"/>`;
   }
-  function specialBadgesMarkup(board,editable=false){
-    const s=details(board);let out='<g id="special-route-badges">';
-    for(const r of board.routes)for(const b of routeBadges(board,r)){
-      const ink='#9f426b';
-      out+=`<g id="route-${escape(r.id)}-${b.kind}-badge" ${editable?`data-route="${escape(r.id)}" data-special-badge="${b.kind}" style="cursor:move"`:''}><title>${b.kind==='locomotive'?`Requires ${b.count} locomotive${b.count===1?'':'s'}`:`Draw ${r.tunnelDraw} cards for the tunnel check`}</title>`;
-      if(b.kind==='locomotive'){out+=ferryMarkup(b,s,editable)+'</g>';continue;}
-      // Follow the lane with the pill only. Draw the number in board coordinates.
-      out+=`<g transform="translate(${b.x} ${b.y})" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="${b.pills[0]}" stroke="${ink}" stroke-width="${b.diameter+.4*s}"/><path class="tunnel-badge-shape" d="${b.pills[0]}" stroke="#f9dce8" stroke-width="${b.diameter-.4*s}"/></g>`;
-      out+=`<text x="${b.x}" y="${b.y}" text-anchor="middle" dominant-baseline="central" style="fill:${ink};font-size:${2.7*s}px;font-weight:700">${b.text}</text></g>`;
-    }return out+'</g>';
+  const hasLabelPosition=city=>Number.isFinite(city.labelDX)&&Number.isFinite(city.labelDY);
+
+  // Sample tracks only when a city still needs an automatic label position.
+  function trackHitCounter(tracks){
+    const buckets=new Map();
+    for(const {g} of tracks){
+      for(let i=0;i<=50;i++){
+        const p=g.point(i/50),key=Math.floor(p.x/10)+','+Math.floor(p.y/10);
+        if(!buckets.has(key))buckets.set(key,[]);
+        buckets.get(key).push(p);
+      }
+    }
+    return (box,pad)=>{
+      const right=Math.floor((box.x+box.w+pad)/10),bottom=Math.floor((box.y+box.h+pad)/10);
+      let count=0;
+      for(let x=Math.floor((box.x-pad)/10);x<=right;x++){
+        for(let y=Math.floor((box.y-pad)/10);y<=bottom;y++){
+          for(const p of buckets.get(x+','+y)||[])if(rectHit(p.x,p.y,box,pad))count++;
+        }
+      }
+      return count;
+    };
   }
   function layout(board){
-    const {width,height}=size(board);
-    const s=details(board);
+    const s=details(board),area=mapArea(board),halo=.65*s;
     const tracks=board.routes.map(r=>({r,g:geometry(board,r)}));
-    const samples=tracks.flatMap(({g})=>Array.from({length:51},(_,i)=>g.point(i/50)));
-    // Spatial buckets keep live dragging responsive on a 100-route board.
-    const buckets=new Map();
-    for(const p of samples){const key=`${Math.floor(p.x/10)},${Math.floor(p.y/10)}`;if(!buckets.has(key))buckets.set(key,[]);buckets.get(key).push(p);}
-    function trackHits(box,pad){
-      let count=0;
-      for(let x=Math.floor((box.x-pad)/10);x<=Math.floor((box.x+box.w+pad)/10);x++)for(let y=Math.floor((box.y-pad)/10);y<=Math.floor((box.y+box.h+pad)/10);y++)
-        for(const p of buckets.get(`${x},${y}`)||[])if(rectHit(p.x,p.y,box,pad))count++;
-      return count;
-    }
+    let trackHits;
     const labels=[],numbers=[],numbered=new Set();
-    for(const {r,g}of tracks){
+    const geometries=new Map(tracks.map(({r,g})=>[r.id,g]));
+    for(const {r}of tracks){
       const key=JSON.stringify([[r.from,r.to].sort(),r.connectionId]);
-      if(!numbered.has(key)){numbered.add(key);numbers.push(countBadge(board,r,g));}
+      if(!numbered.has(key)){numbered.add(key);numbers.push(countBadge(board,r,geometries));}
     }
     for(const c of board.cities){
-      const {width:w,height:h,lineHeight}=cityLabelMetrics(c.name,s),candidates=[];
-      if(Number.isFinite(c.labelDX)&&Number.isFinite(c.labelDY)){
-        const x=c.x+c.labelDX,y=c.y+c.labelDY,anchor=c.labelAnchor||'middle';
-        labels.push({id:c.id,x,y,anchor,box:{x:x-(anchor==='middle'?w/2:anchor==='end'?w:0),y:y-3.2*s,w,h}});
+      const {width:w,height:h,lineHeight}=cityLabelMetrics(c.name,s);
+      function labelAt(dx,dy,anchor){
+        const x=c.x+dx,y=c.y+dy;
+        const left=x-(anchor==='middle'?w/2:anchor==='end'?w:0);
+        return {id:c.id,x,y,anchor,box:{x:left,y:y-3.2*s,w,h}};
+      }
+      if(hasLabelPosition(c)){
+        labels.push(labelAt(c.labelDX,c.labelDY,c.labelAnchor||'middle'));
         continue;
       }
+      trackHits??=trackHitCounter(tracks);
+      const candidates=[];
       for(const gap of [6,9,12].map(v=>v*s))candidates.push([0,-gap-(h-lineHeight),'middle'],[0,gap+3*s,'middle'],[gap,s,'start'],[-gap,s,'end'],[gap,-gap/2,'start'],[-gap,-gap/2,'end'],[gap,gap/2+2*s,'start'],[-gap,gap/2+2*s,'end']);
       let best;
       for(const [dx,dy,anchor]of candidates){
-        const x=c.x+dx,y=c.y+dy,box={x:x-(anchor==='middle'?w/2:anchor==='end'?w:0),y:y-3.2*s,w,h};
+        const label=labelAt(dx,dy,anchor),{box}=label;
         let score=Math.hypot(dx,dy)*.1;
         score+=trackHits(box,2.8*s)*5;
         score+=board.cities.filter(p=>p.id!==c.id&&rectHit(p.x,p.y,box,4*s)).length*250;
         score+=labels.filter(p=>box.x<p.box.x+p.box.w+1&&box.x+w>p.box.x-1&&box.y<p.box.y+p.box.h+1&&box.y+h>p.box.y).length*250;
         score+=numbers.filter(p=>rectHit(p.x,p.y,box,p.radius+.8)).length*250;
-        const area=mapArea(board),halo=.65*s;
         if(box.x<area.left+halo||box.x+w>area.right-halo||box.y<area.top+halo||box.y+box.h>area.bottom-halo)score+=10000;
-        if(!best||score<best.score)best={id:c.id,x,y,anchor,box,score};
+        if(!best||score<best.score)best={...label,score};
       }labels.push(best);
     }
     return {tracks,labels,numbers};
   }
   function pinLabels(board){
+    if(board.cities.every(hasLabelPosition))return;
     for(const label of layout(board).labels){
       const city=board.cities.find(c=>c.id===label.id);
-      if(!Number.isFinite(city.labelDX)||!Number.isFinite(city.labelDY))Object.assign(city,{labelDX:label.x-city.x,labelDY:label.y-city.y,labelAnchor:label.anchor});
+      if(!hasLabelPosition(city))Object.assign(city,{labelDX:label.x-city.x,labelDY:label.y-city.y,labelAnchor:label.anchor});
     }
   }
-  const mapColors={teal:'#194546',gold:'#b28345',cream:'#fcf9f0'};
-  const gem=(x,y,r)=>`<path fill="${mapColors.gold}" d="M${x} ${y-r}l${r} ${r} -${r} ${r} -${r} -${r}Z"/>`;
-
-  // Keep the network and terrain in the same paper coordinates. Framing is
-  // a display transform, so toggling the border never moves a saved city.
-  function mapViewport(board){
-    const {width,height}=size(board),unit=Math.min(width,height)/297;
-    const left=board.showBorder?12*unit:0;
-    const bottom=board.showBorder?18.5*unit:0;
-    const top=board.showBorder&&board.showTitle!==false?31*unit:bottom;
-    const w=width-2*left,h=height-top-bottom;
-    const scale=Math.min(w/width,h/height);
-    return {left,top,w,h,unit,scale,x:(width-width*scale)/2,y:top+(h-height*scale)/2};
+  // Store the centre as fractions of the page, so moving or resizing the
+  // underlying map does not move the title.
+  const titleMeasure=typeof document==='undefined'?null:document.createElement('canvas').getContext('2d');
+  function titlePlacement(board,position=board.titlePosition){
+    const {width,height}=size(board),s=details(board),pad=1.6*s;
+    const title=board.title.trim();
+    if(titleMeasure)titleMeasure.font='bold 100px Georgia,serif';
+    const em=titleMeasure?titleMeasure.measureText(title).width/100:cityLabelMetrics(title,1).width/3.57;
+    const font=Math.min(6.8*s,(width-2*pad)/Math.max(em,1));
+    const w=em*font+2*pad,h=font*1.2+2*pad;
+    const cx=position?position.x*width:width/2;
+    const cy=position?position.y*height:(board.trackers?trackerBottom:0)+Math.max(10,h/2+2);
+    return {x:Math.max(w/2,Math.min(width-w/2,cx)),y:Math.max(h/2,Math.min(height-h/2,cy)),w,h,font};
   }
-  function mapFrame(board,view){
-    const {width,height}=size(board),{teal,gold}=mapColors;
-    const {left,top,w,h,unit}=view,W=width/unit,H=height/unit;
-    const corner=`<path d="M5 37V5H37M8 37V16Q16 16 16 8H37" fill="none" stroke="${teal}" stroke-width=".52"/>${gem(10.1,10.1,1.85)}<path d="M11 26V18Q18 18 18 11H26" fill="none" stroke="${gold}" stroke-width=".42"/>`;
-    const rule=y=>`<path d="M${W*.155} ${y}H${W/2-7}M${W/2+7} ${y}H${W*.845}" stroke="${gold}" stroke-width=".3"/>
-      ${gem(W/2,y,1.8)}${gem(W/2-5,y,.8)}${gem(W/2+5,y,.8)}`;
-    return `<g id="decorative-border" pointer-events="none">
-      <g transform="scale(${unit})">
-        <path d="M37 5H${W-37}M37 ${H-5}H${W-37}M5 37V${H-37}M${W-5} 37V${H-37}" fill="none" stroke="${teal}" stroke-width=".52"/>
-        <path d="M37 8H${W-37}M37 ${H-8}H${W-37}M8 37V${H-37}M${W-8} 37V${H-37}" fill="none" stroke="${teal}" stroke-width=".25"/>
-        ${corner}<g transform="translate(${W} 0) scale(-1 1)">${corner}</g>
-        <g transform="translate(${W} ${H}) scale(-1 -1)">${corner}</g>
-        <g transform="translate(0 ${H}) scale(1 -1)">${corner}</g>
-        ${board.showTitle===false?rule(13.2):''}${rule(H-13.2)}
-      </g>
-      <rect x="${left}" y="${top}" width="${w}" height="${h}" stroke="${teal}" stroke-width="${.5*unit}" fill="none"/>
+  function mapHeading(board){
+    if(board.showTitle===false||!board.title.trim())return '';
+    const {x,y,font}=titlePlacement(board);
+    return `<g id="heading" transform="translate(${x} ${y})" pointer-events="none">
+      <text class="map-title" text-anchor="middle" dominant-baseline="central" font-size="${font}">${escape(board.title.trim())}</text>
     </g>`;
   }
-  function mapHeading(board,view,ink){
-    const {width}=size(board),{teal,gold}=mapColors;
-    const title=board.title.trim().toUpperCase();
-    if(!title||board.showTitle===false)return '';
-    const unit=board.showBorder?view.unit:Math.min(1,view.unit);
-    const y=board.showBorder?17.3*unit:9;
-    const font=Math.min(9.8*unit,width*.7/(title.length*.8));
-    const titleWidth=Math.min(width*.72,[...title].reduce((n,c)=>n+(' I1'.includes(c) ? .47 : 'MW'.includes(c)?1.16:.84),0)*font);
-    const gap=5*unit,wingWidth=(width-titleWidth)/2-gap-33*unit;
-    const wing=`<path fill="${gold}" d="M0-1.6H88L85-.3H3ZM27 1.6H84L81 2.6H30ZM53 4.1H79L76 4.8H56Z"/>${gem(91,0,1.9)}`;
-    const ornament=wingWidth>10?`<g transform="translate(${33*unit} 0) scale(${wingWidth/91} ${unit})">${wing}</g>`:'';
-    return `<g id="heading" transform="translate(0 ${y})" pointer-events="none">
-      ${ornament}<g transform="translate(${width} 0) scale(-1 1)">${ornament}</g>
-      <text x="${width/2}" y="${font*.41}" style="font-family:Georgia,serif;fill:${board.showBorder?teal:ink}" font-size="${font}" font-weight="700" letter-spacing="${font*.118}" text-anchor="middle" textLength="${titleWidth}" lengthAdjust="spacingAndGlyphs">${escape(title)}</text>
-    </g>`;
-  }
-  function station(x,y,element,id=''){
-    const {teal,cream,gold}=mapColors;
-    return `<circle ${id?'id="'+id+'" ':''}cx="${x}" cy="${y}" r="${2.67*element}" fill="${teal}" stroke="${cream}" stroke-width="${.18*element}"/>
-      <circle cx="${x}" cy="${y}" r="${2.11*element}" fill="${cream}"/>
-      <circle cx="${x}" cy="${y}" r="${1.42*element}" fill="${gold}"/>
-      <circle cx="${x}" cy="${y}" r="${.8*element}" fill="${teal}"/>`;
+  function station(board,x,y,element,id=''){
+    const {ink,frame=ink,paper,accent}=themeFor(board);
+    return `<circle ${id?'id="'+id+'" ':''}cx="${x}" cy="${y}" r="${2.67*element}" fill="${frame}" stroke="${paper}" stroke-width="${.18*element}"/>
+      <circle cx="${x}" cy="${y}" r="${2.11*element}" fill="${paper}"/>
+      <circle cx="${x}" cy="${y}" r="${1.42*element}" fill="${accent}"/>
+      <circle cx="${x}" cy="${y}" r="${.8*element}" fill="${ink}"/>`;
   }
 
-  // Fractional coordinates keep a dragged rose in the same part of the board
-  // across paper changes. Reserve space for the optional play aids.
-  function compassPlacement(board,position=board.compass??defaultCompass()){
-    const {width,height}=size(board),area=mapArea(board);
-    const scale=Math.min(width,height)/297,radius=30*scale;
-    const x=Math.max(area.left+radius,Math.min(area.right-radius,position.x*width));
-    const y=Math.max(area.top+radius,Math.min(area.bottom-radius,position.y*height));
-    return {x,y,scale};
-  }
-  function compassRose(board,ink){
-    const {gold}=mapColors,contrast=ink===mapColors.teal?mapColors.cream:mapColors.teal;
-    const {x,y,scale}=compassPlacement(board);
-    return `<g id="compass-rose" transform="translate(${x} ${y}) scale(${scale})" pointer-events="none">
-      <g fill="none" stroke="${ink}" opacity=".84"><circle r="20" stroke-width=".38"/><circle r="18.7" stroke-width=".22"/><circle r="17.2" stroke-width="2.5" stroke-dasharray=".21 1.291"/></g>
-      ${[0,90,180,270].map((angle,i)=>`<g transform="rotate(${angle})"><path d="M0 0L-2.4-5.4 -12-12 -5.4-2.4Z" fill="${gold}" stroke="${ink}" stroke-width=".25"/><path d="M0-23L-4 0H4Z" fill="${contrast}" stroke="${ink}" stroke-width=".35"/><path d="M0-23L4 0H0Z" fill="${ink}"/><text y="-25" style="fill:${ink};font:bold 4.9px Georgia" transform="rotate(${-angle} 0 -26.6)" text-anchor="middle">${'NESW'[i]}</text></g>`).join('')}
-      <circle r="4" fill="${contrast}" stroke="${ink}" stroke-width=".5"/><circle r="2.6" fill="${gold}"/><circle r=".95" fill="${ink}"/></g>`;
-  }
-
-  function content(board,editable=false,clipId='map-frame-clip'){
+  function content(board,editable=false,clipId='map-paper-clip'){
     const {width,height,label}=size(board);
     const element=details(board);
     const e=escape,{tracks,labels,numbers}=layout(board);
-    const background=board.background||'#eef3e8';
+    const {ink,paper,grid}=themeFor(board),background=board.background||paper;
     const rgb=[1,3,5].map(i=>parseInt(background.slice(i,i+2),16));
-    const mapInk=rgb[0]*.299+rgb[1]*.587+rgb[2]*.114>145?mapColors.teal:mapColors.cream;
-    let s=`<title>${e(board.title)}</title><desc>${label} ${board.orientation||'landscape'} dry-erase train board. ${board.cities.length} cities; ${board.routes.length} routes.</desc><style>text{font-family:Arial,Helvetica,sans-serif;fill:#20242a}.map-reference text,#heading text,#train-trackers text{fill:${mapInk}}.city-label{font-family:Georgia,serif;font-size:${3.57*element}px;font-weight:700;fill:${mapInk};paint-order:stroke fill;stroke:${mapInk===mapColors.teal?mapColors.cream:mapColors.teal};stroke-width:${1.3*element}px;stroke-linejoin:round}.route-number{font-size:3.5px;font-weight:700;text-anchor:middle;paint-order:stroke fill;stroke:white;stroke-width:1.1px}</style>`;
-    const view=mapViewport(board);
-    const bounds=`x="${view.left}" y="${view.top}" width="${view.w}" height="${view.h}"`;
-    if(board.showBorder)s+=`<rect width="${width}" height="${height}" fill="${mapColors.cream}"/>`;
+    const mapInk=rgb[0]*.299+rgb[1]*.587+rgb[2]*.114>145?ink:paper;
+    let s=`<title>${e(board.title)}</title><desc>${label} ${board.orientation||'landscape'} dry-erase train board. ${board.cities.length} cities; ${board.routes.length} routes.</desc><style>text{font-family:Arial,Helvetica,sans-serif;fill:#20242a}.map-reference text,#train-trackers text{fill:${mapInk}}.city-label{font-size:${3.57*element}px}.city-label,.map-title{font-family:Georgia,serif;font-weight:700;fill:${mapInk};paint-order:stroke fill;stroke:${mapInk===ink?paper:ink};stroke-width:${1.3*element}px;stroke-linejoin:round}.route-number{font-size:3.5px;font-weight:700;text-anchor:middle;paint-order:stroke fill;stroke:white;stroke-width:1.1px}</style>`;
+    const bounds=`width="${width}" height="${height}"`;
     s+=`<defs><clipPath id="${clipId}"><rect ${bounds}/></clipPath></defs>
       <g clip-path="url(#${clipId})"><rect id="map-background-fill" ${bounds} fill="${background}"/>
-      <g id="map-surface" transform="translate(${view.x} ${view.y}) scale(${view.scale})">${terrainMarkup(board)}`;
-    if(board.showCompass)s+=compassRose(board,mapInk);
+      <g id="map-surface">${terrainMarkup(board)}`;
     if(board.trackers){
       const boxWidth=Math.min(7.2,(width-45-44*.8-8*1.5)/45);
       s+='<g id="train-trackers">';
       for(let i=1;i<=5;i++){
-        const y=trackerTop(board)+(i-1)*6.4;s+=`<g id="player-${i}-tracker"><text x="10" y="${y+3.7}" font-size="3.1">Player ${i}</text>`;
+        const y=trackerTop+(i-1)*6.4;s+=`<g id="player-${i}-tracker"><text x="10" y="${y+3.7}" font-size="3.1">Player ${i}</text>`;
         for(let section=0;section<9;section++){
           s+=`<g id="player-${i}-section-${section+1}">`;
           for(let box=0;box<5;box++){
             const index=section*5+box,x=35+index*(boxWidth+.8)+section*1.5;
-            s+=`<rect id="player-${i}-box-${index+1}" x="${x.toFixed(3)}" y="${y}" width="${Number(boxWidth.toFixed(3))}" height="4.8" rx=".9" ry=".9" fill="white" stroke="#535860" stroke-width=".22"/>`;
+            s+=`<rect id="player-${i}-box-${index+1}" x="${x.toFixed(3)}" y="${y}" width="${Number(boxWidth.toFixed(3))}" height="4.8" rx=".9" ry=".9" fill="white" stroke="${grid}" stroke-width=".22"/>`;
           }s+='</g>';
         }s+='</g>';
       }s+='</g>';
     }
-    s+='<g id="routes" fill="none" stroke-linecap="butt" stroke-linejoin="round">';
+    s+='<g id="map-network"><g id="routes" fill="none" stroke-linecap="butt" stroke-linejoin="round">';
     const badgeTracks=new Map(numbers.map(n=>[n.trackId,n]));
     const orderedTracks=[...tracks.filter(({r})=>!badgeTracks.has(r.id)),...tracks.filter(({r})=>badgeTracks.has(r.id))];
     for(const {r,g}of orderedTracks){
       const n=badgeTracks.get(r.id);
-      s+=`<g id="route-${e(r.id)}" ${editable?`data-route="${e(r.id)}" tabindex="0" role="button" aria-label="Edit route: ${e(cityNameText(g.a.name))} to ${e(cityNameText(g.b.name))}, ${r.length} trains"`:''} data-from="${e(r.from)}" data-to="${e(r.to)}" data-length="${r.length}" data-color="${r.color}"><title>${e(cityNameText(g.a.name))} – ${e(cityNameText(g.b.name))}: ${r.length} trains, ${r.color}</title>`;
+      const requirement=r.tunnel?', tunnel draw '+r.tunnelDraw:r.water?', '+r.locomotives+' locomotive'+(r.locomotives===1?'':'s')+' required':'';
+      s+=`<g id="route-${e(r.id)}" ${editable?`data-route="${e(r.id)}" tabindex="0" role="button" aria-label="Edit route: ${e(cityNameText(g.a.name))} to ${e(cityNameText(g.b.name))}, ${r.length} trains${requirement}"`:''} data-from="${e(r.from)}" data-to="${e(r.to)}" data-length="${r.length}" data-color="${r.color}"><title>${e(cityNameText(g.a.name))} – ${e(cityNameText(g.b.name))}: ${r.length} trains, ${r.color}${requirement}</title>`;
       if(editable)s+=`<path d="${g.d}" stroke="transparent" stroke-width="9" pointer-events="stroke"/>`;
       s+=`<path id="route-${e(r.id)}-outline" d="${g.d}" stroke="${palette[r.color]}" stroke-width="${(3*element).toFixed(1)}"/>`;
       if(n)s+=countShape(n,n.radius+.3*element,palette[n.color],'count-outline');
       const fill=trackFill(r.color);
       s+=`<path id="route-${e(r.id)}-interior" d="${g.innerD}" stroke="${fill}" stroke-width="${1.8*element}"/>`;
       if(n)s+=countShape(n,n.radius-.3*element,fill,'count-circle');
+      if(r.tunnel&&r.tunnelDraw!==3)s+=tunnelMarkup(r,g,element,n);
+      else if(r.water)s+=ferryMarkup(r,g,element,!!n);
       s+='</g>';
     }s+='</g><g id="route-length-labels">';
-    for(const n of numbers)s+=badgeMarkup(board,n,editable);s+='</g>'+specialBadgesMarkup(board,editable)+`<g id="cities">`;
-    for(const c of board.cities)s+=`<g ${editable?`data-city="${e(c.id)}" tabindex="0" role="button" aria-label="Select city: ${e(cityNameText(c.name))}"`:''}><title>${e(cityNameText(c.name))}</title>${editable?`<circle cx="${c.x}" cy="${c.y}" r="5" fill="transparent" stroke="none"/>`:''}${station(c.x,c.y,element,'city-'+e(c.id))}</g>`;
+    for(const n of numbers)s+=badgeMarkup(board,n,editable);
+    s+='</g><g id="cities">';
+    for(const c of board.cities)s+=`<g ${editable?`data-city="${e(c.id)}" tabindex="0" role="button" aria-label="Select city: ${e(cityNameText(c.name))}"`:''}><title>${e(cityNameText(c.name))}</title>${editable?`<circle cx="${c.x}" cy="${c.y}" r="5" fill="transparent" stroke="none"/>`:''}${station(board,c.x,c.y,element,'city-'+e(c.id))}</g>`;
     s+='</g><g id="city-labels">';
     for(const l of labels){
       const c=board.cities.find(c=>c.id===l.id),{lines,lineHeight}=cityLabelMetrics(c.name,element);
@@ -1116,17 +1119,52 @@ const BoardCore = (() => {
       const label=multiline?lines.map((line,i)=>`<tspan x="${x}" dy="${i?lineHeight:0}">${e(line)}</tspan>`).join(''):e(lines[0]);
       s+=`<text id="label-${e(c.id)}" class="city-label" x="${x}" y="${l.y}" text-anchor="${anchor}" ${editable?`data-city="${e(c.id)}" data-city-label="${e(c.id)}"`:''}>${label}</text>`;
     }
-    s+='</g>';
+    s+='</g></g>';
     if(board.scoring){s+=`<g id="scoring-reference" class="map-reference" transform="translate(10 ${height-7})"><text font-size="2.8" font-weight="700">ROUTE SCORING</text>`;[1,2,3,4,5,6].forEach((v,i)=>{s+=`<text x="${37+i*21}" font-size="2.8">${v} = ${[1,2,4,7,10,15][i]} pt${v===1?'':'s'}</text>`;});s+='</g>';}
     s+='</g></g>';
-    if(board.showBorder)s+=mapFrame(board,view);
-    return s+mapHeading(board,view,mapInk);
+    return s+mapHeading(board);
   }
   const svg=board=>{const {width,height}=size(board);return `<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" width="${width}mm" height="${height}mm" viewBox="0 0 ${width} ${height}">${content(board)}</svg>\n`;};
+  // Both ticket distances and component counts use the undirected route network.
+  function network(board){
+    const neighbors=new Map(board.cities.map(c=>[c.id,[]]));
+    for(const {from,to,length} of board.routes){
+      neighbors.get(from).push({id:to,length});
+      neighbors.get(to).push({id:from,length});
+    }
+    return neighbors;
+  }
   function shortestDistance(board,from,to){
-    const costs=new Map(board.cities.map(c=>[c.id,Infinity])),pending=new Set(costs.keys());if(!costs.has(from)||!costs.has(to))return null;costs.set(from,0);
-    while(pending.size){let next=null,best=Infinity;for(const id of pending)if(costs.get(id)<best){next=id;best=costs.get(id);}if(next===null)return null;if(next===to)return best;pending.delete(next);for(const r of board.routes){const other=r.from===next?r.to:r.to===next?r.from:null;if(other&&pending.has(other))costs.set(other,Math.min(costs.get(other),best+r.length));}}
+    const neighbors=network(board);
+    if(!neighbors.has(from)||!neighbors.has(to))return null;
+    const pending=new Map(board.cities.map(c=>[c.id,Infinity]));
+    pending.set(from,0);
+    while(pending.size){
+      let next=null,best=Infinity;
+      for(const [id,cost] of pending){
+        if(cost<best){next=id;best=cost;}
+      }
+      if(next===null)return null;
+      if(next===to)return best;
+      pending.delete(next);
+      for(const {id,length} of neighbors.get(next)){
+        if(pending.has(id))pending.set(id,Math.min(pending.get(id),best+length));
+      }
+    }
     return null;
+  }
+  function components(board){
+    const neighbors=network(board),unseen=new Set(neighbors.keys());
+    let count=0;
+    while(unseen.size){
+      count++;
+      const stack=[unseen.values().next().value];
+      unseen.delete(stack[0]);
+      while(stack.length){
+        for(const {id} of neighbors.get(stack.pop()))if(unseen.delete(id))stack.push(id);
+      }
+    }
+    return count;
   }
   function wrapName(name,max){
     const lines=[];
@@ -1145,23 +1183,22 @@ const BoardCore = (() => {
     return lines;
   }
   const ticketSize={width:88.9,height:63.5,border:3,paperWidth:82.9,paperHeight:57.5};
-  const ticketInk={teal:'#194546',gold:'#b28345',cream:'#fcf9f0',sage:'#edf0e7',A:'#166966',B:'#aa492b'};
-  function ticketMarker(x,y,tag,r,cityId){
+  function ticketMarker(colors,x,y,tag,r,cityId){
     const target=cityId?`class="ticket-map-endpoint" data-city="${escape(cityId)}"`:'';
-    return `<circle cx="${x}" cy="${y}" r="${r+.26}" fill="${ticketInk.cream}"/>
-      <circle ${target} cx="${x}" cy="${y}" r="${r}" fill="${ticketInk[tag]}"/>
+    return `<circle cx="${x}" cy="${y}" r="${r+.26}" fill="${colors.paper}"/>
+      <circle ${target} cx="${x}" cy="${y}" r="${r}" fill="${colors[tag]}"/>
       <text x="${x}" y="${y+r*.41}" text-anchor="middle" font-size="${r*1.16}" font-weight="bold" style="fill:white;font-family:Arial,sans-serif">${tag}</text>`;
   }
   function ticketMap(board,t){
-    const {teal,sage}=ticketInk,frame={x:38.9,y:13.05,width:39.3,height:28.7};
+    const colors=themeFor(board),{ink,inset,grid}=colors,frame={x:38.9,y:13.05,width:39.3,height:28.7};
     // Centre the entire board in the inset, with equal scaling on both axes.
     const {width,height}=size(board),scale=Math.min(34/width,23.8/height);
     const origin={x:58.55-width*scale/2,y:27.4-height*scale/2};
     const positions=board.cities.map(c=>({id:c.id,x:origin.x+c.x*scale,y:origin.y+c.y*scale}));
     const a=positions.find(p=>p.id===t.from),b=positions.find(p=>p.id===t.to);
-    let markup=`<g class="ticket-map"><rect x="${frame.x}" y="${frame.y}" width="${frame.width}" height="${frame.height}" rx="1.15" fill="${sage}" stroke="#809990" stroke-width=".23"/>`;
-    for(const p of positions)markup+=`<circle cx="${p.x}" cy="${p.y}" r=".44" fill="#96aaa0"/>`;
-    markup+=`<path d="M${a.x} ${a.y}L${b.x} ${b.y}" fill="none" stroke="${teal}" stroke-dasharray="1.25 1" stroke-width=".43"/>`;
+    let markup=`<g class="ticket-map"><rect x="${frame.x}" y="${frame.y}" width="${frame.width}" height="${frame.height}" rx="1.15" fill="${inset}" stroke="${grid}" stroke-opacity=".72" stroke-width=".23"/>`;
+    for(const p of positions)markup+=`<circle cx="${p.x}" cy="${p.y}" r=".44" fill="${grid}" opacity=".61"/>`;
+    markup+=`<path d="M${a.x} ${a.y}L${b.x} ${b.y}" fill="none" stroke="${ink}" stroke-dasharray="1.25 1" stroke-width=".43"/>`;
     const distance=(p,q)=>Math.hypot(p.x-q.x,p.y-q.y);
     let start=a,end=b;
     // If the two badges would overlap, keep the true locations as dots and
@@ -1181,11 +1218,11 @@ const BoardCore = (() => {
         const gap=distance(p,q);
         if(gap>best){start=p;end=q;best=gap;}
       }
-      for(const [p,q,color] of [[a,start,ticketInk.A],[b,end,ticketInk.B]]){
+      for(const [p,q,color] of [[a,start,colors.A],[b,end,colors.B]]){
         markup+=`<path d="M${p.x} ${p.y}L${q.x} ${q.y}" stroke="${color}" stroke-width=".24"/><circle cx="${p.x}" cy="${p.y}" r=".58" fill="${color}"/>`;
       }
     }
-    markup+=ticketMarker(start.x,start.y,'A',1.83,a.id)+ticketMarker(end.x,end.y,'B',1.83,b.id);
+    markup+=ticketMarker(colors,start.x,start.y,'A',1.83,a.id)+ticketMarker(colors,end.x,end.y,'B',1.83,b.id);
     return {positions,scale,frame,origin,markup:markup+'</g>'};
   }
   // Use the natural type width for short labels. Constrain long lines so
@@ -1199,70 +1236,121 @@ const BoardCore = (() => {
     }
     return units*font+line.length*spacing>width?`textLength="${width}" lengthAdjust="spacingAndGlyphs"`:'';
   }
-  function ticketCity(city,y,tag){
+  function ticketCity(colors,city,y,tag){
     const parts=cityNameLines(city.name);
     let lines=parts.flatMap(part=>wrapName(part,12));
     if(lines.length>3)lines=parts.flatMap(part=>wrapName(part,20));
     const leading=Math.min(4.05,9.8/lines.length);
     const font=Math.min(leading*.9,lines.some(line=>line.length>11)?3.25:3.63);
-    return ticketMarker(7.6,y,tag,2.16)+lines.map((line,i)=>{
+    return ticketMarker(colors,7.6,y,tag,2.16)+lines.map((line,i)=>{
       const baseline=y+font*.353+(i-(lines.length-1)/2)*leading;
-      return `<text x="11.35" y="${baseline}" font-size="${font}" font-weight="bold" style="font-family:Georgia,serif;fill:${ticketInk.teal}" ${ticketTextFit(line,font,25.5)}>${escape(line)}</text>`;
+      return `<text x="11.35" y="${baseline}" font-size="${font}" font-weight="bold" style="font-family:Georgia,serif;fill:${colors.ink}" ${ticketTextFit(line,font,25.5)}>${escape(line)}</text>`;
     }).join('');
   }
-  function ticketTitle(title){
+  function ticketTitle(colors,title){
     const lines=wrapName(title.toUpperCase(),title.length>42?33:20);
     const font=lines.length===1?2.18:Math.min(2,6.4/lines.length);
     const spacing=lines.length===1 ? .32 : .15;
     return lines.map((line,i)=>{
       const y=48.55-(lines.length-1-i)*font*1.16;
-      return `<text x="58.65" y="${y}" font-size="${font}" letter-spacing="${spacing}" font-weight="bold" text-anchor="middle" style="font-family:Arial,sans-serif;fill:${ticketInk.teal}" ${ticketTextFit(line,font,39,spacing)}>${escape(line)}</text>`;
+      return `<text x="58.65" y="${y}" font-size="${font}" letter-spacing="${spacing}" font-weight="bold" text-anchor="middle" style="font-family:Arial,sans-serif;fill:${colors.ink}" ${ticketTextFit(line,font,39,spacing)}>${escape(line)}</text>`;
     }).join('');
   }
   function ticketCard(board,t){
-    const {teal,gold,cream}=ticketInk;
+    const colors=themeFor(board),{ink,frame=ink,accent,paper}=colors;
     const {paperWidth,paperHeight}=ticketSize;
     const a=board.cities.find(c=>c.id===t.from),b=board.cities.find(c=>c.id===t.to);
     const label=escape(`${cityNameText(a.name)} to ${cityNameText(b.name)}, ${t.points} points`);
     const pointsFont=Math.min(6.75,20/String(t.points).length);
-    const diamond=(x,y,r=.7)=>`<path fill="${gold}" d="M${x} ${y-r}l${r} ${r} -${r} ${r} -${r} -${r}Z"/>`;
-    const wing=`<path fill="${gold}" d="M6 6.1h12l-1.4 .75H7ZM8.4 7.6h7.8l-1 .56H9.4ZM11 8.9h3.6l-1 .45H12Z"/>${diamond(19.5,7.1,.77)}`;
+    const diamond=(x,y,r=.7)=>`<path fill="${accent}" d="M${x} ${y-r}l${r} ${r} -${r} ${r} -${r} -${r}Z"/>`;
+    const wing=`<path fill="${accent}" d="M6 6.1h12l-1.4 .75H7ZM8.4 7.6h7.8l-1 .56H9.4ZM11 8.9h3.6l-1 .45H12Z"/>${diamond(19.5,7.1,.77)}`;
     return `<svg xmlns="http://www.w3.org/2000/svg" width="${paperWidth}mm" height="${paperHeight}mm" viewBox="0 0 ${paperWidth} ${paperHeight}" role="img" aria-label="${label}">
-      <rect width="82.9" height="57.5" fill="${cream}"/>
-      <path d="M1.5 1.5H81.4V56H1.5Z" fill="none" stroke="${teal}" stroke-width=".38"/>
-      <path d="M2.45 5.4Q5.4 5.4 5.4 2.45H77.5Q77.5 5.4 80.45 5.4V52.1Q77.5 52.1 77.5 55.05H5.4Q5.4 52.1 2.45 52.1Z" fill="none" stroke="${teal}" stroke-width=".17"/>
+      <rect width="82.9" height="57.5" fill="${paper}"/>
+      <path d="M1.5 1.5H81.4V56H1.5Z" fill="none" stroke="${frame}" stroke-width=".38"/>
+      <path d="M2.45 5.4Q5.4 5.4 5.4 2.45H77.5Q77.5 5.4 80.45 5.4V52.1Q77.5 52.1 77.5 55.05H5.4Q5.4 52.1 2.45 52.1Z" fill="none" stroke="${frame}" stroke-width=".17"/>
       ${diamond(3.33,3.33)}${diamond(79.57,3.33)}${diamond(3.33,54.17)}${diamond(79.57,54.17)}
       ${wing}<g transform="translate(82.9 0) scale(-1 1)">${wing}</g>
-      <text x="41.6" y="8.4" font-size="2.72" letter-spacing=".29" style="font-family:Georgia,serif;fill:${teal}" font-weight="bold" text-anchor="middle">DESTINATION TICKET</text>
-      <path d="M7.6 18V29" fill="none" stroke="${gold}" stroke-width=".4"/>${diamond(7.6,23.5,.78)}
-      ${ticketCity(a,18,'A')}${ticketCity(b,29,'B')}
+      <text x="41.6" y="8.4" font-size="2.72" letter-spacing=".29" style="font-family:Georgia,serif;fill:${ink}" font-weight="bold" text-anchor="middle">DESTINATION TICKET</text>
+      <path d="M7.6 18V29" fill="none" stroke="${accent}" stroke-width=".4"/>${diamond(7.6,23.5,.78)}
+      ${ticketCity(colors,a,18,'A')}${ticketCity(colors,b,29,'B')}
       <g transform="translate(20.8 43.3)">
-        <path d="M-15 0H15" stroke="${gold}" stroke-width=".25"/>${diamond(-12,0)}${diamond(12,0)}
-        <circle r="8.15" fill="${cream}" stroke="${gold}" stroke-width=".35"/>
-        <circle class="ticket-points-circle" r="7.48" fill="${teal}"/>
-        <text y="${1.2+(pointsFont-6.75)*.34}" text-anchor="middle" font-size="${pointsFont}" font-weight="bold" style="font-family:Arial,sans-serif;fill:${cream}">${t.points}</text>
-        <text x=".18" y="4.35" text-anchor="middle" font-size="1.63" letter-spacing=".28" font-weight="bold" style="font-family:Arial,sans-serif;fill:${cream}">POINTS</text>
+        <path d="M-15 0H15" stroke="${accent}" stroke-width=".25"/>${diamond(-12,0)}${diamond(12,0)}
+        <circle r="8.15" fill="${paper}" stroke="${accent}" stroke-width=".35"/>
+        <circle class="ticket-points-circle" r="7.48" fill="${ink}"/>
+        <text y="${1.2+(pointsFont-6.75)*.34}" text-anchor="middle" font-size="${pointsFont}" font-weight="bold" style="font-family:Arial,sans-serif;fill:${paper}">${t.points}</text>
+        <text x=".18" y="4.35" text-anchor="middle" font-size="1.63" letter-spacing=".28" font-weight="bold" style="font-family:Arial,sans-serif;fill:${paper}">POINTS</text>
       </g>
       ${ticketMap(board,t).markup}
-      ${ticketTitle(board.title)}
-      <path d="M50 51H56.7M60.4 51H67" stroke="${gold}" stroke-width=".24"/>${diamond(58.55,51,.76)}
+      ${ticketTitle(colors,board.title)}
+      <path d="M50 51H56.7M60.4 51H67" stroke="${accent}" stroke-width=".24"/>${diamond(58.55,51,.76)}
     </svg>`;
   }
+  // All cards in the deck share the same back. The solid ink extends beyond
+  // the cut line to allow for small differences in duplex printer alignment.
+  function ticketBack(board){
+    const colors=themeFor(board),{ink,accent,paper}=colors;
+    const {paperWidth:w,paperHeight:h}=ticketSize,bleed=1.5;
+    const title=cityNameText(board.title).toUpperCase();
+    const lines=wrapName(title,Math.max(23,Math.ceil(title.length/2)));
+    const font=lines.length===1?4.1:Math.min(3.2,8/lines.length);
+    const spacing=lines.length===1 ? .48 : .25;
+    const name=lines.map((line,i)=>{
+      const y=48.1+font*(.34+(i-(lines.length-1)/2)*1.14);
+      return `<text x="41.45" y="${y}" style="font-family:Georgia,serif;fill:${paper}" font-size="${font}" letter-spacing="${spacing}" ${ticketTextFit(line,font,64,spacing)}>${escape(line)}</text>`;
+    }).join('');
+    const corner=`<path d="M3 9V3H9M4.1 8.1A4 4 0 0 0 8.1 4.1" fill="none" stroke="${accent}" stroke-width=".32"/>
+      <path d="M4.75 3.9l.85.85-.85.85-.85-.85Z" fill="${paper}"/>`;
+    const wing=`<path d="M5.8 25.3h10v1H7.1ZM7.8 27.5H16v.8H9ZM10 29.5h6v.65h-5Z" fill="${accent}"/>
+      <path d="M8.1 15.2V22m0 10v7.2M11.5 7.35H19" stroke="${accent}" stroke-width=".24"/>
+      <path d="M8.1 11.2l.9 1.45-.9 1.45-.9-1.45Zm0 28.9.9 1.45L8.1 43l-.9-1.45ZM20.5 6.5l.85.85-.85.85-.85-.85Z" fill="${accent}"/>`;
+    const rays=Array.from({length:72},(_,i)=>{
+      const angle=i*Math.PI/36,dx=Math.sin(angle),dy=Math.cos(angle);
+      if(Math.abs(dy)<.24)return ''; // Leave room for the wings.
+      const point=r=>(dx*r).toFixed(3)+' '+(dy*r).toFixed(3);
+      return 'M'+point(14.8)+'L'+point(i%3===0?16.4:15.7);
+    }).join('');
+    return `<g class="ticket-back" role="img" aria-label="Destination ticket back">
+      <rect x="${-bleed}" y="${-bleed}" width="${w+2*bleed}" height="${h+2*bleed}" fill="${ink}"/>
+      <g fill="none" stroke="${accent}">
+        <rect x="2" y="2" width="78.9" height="53.5" stroke-width=".3"/>
+        <path d="M3.2 9.4Q9.4 9.4 9.4 3.2H73.5Q73.5 9.4 79.7 9.4V48.1Q73.5 48.1 73.5 54.3H9.4Q9.4 48.1 3.2 48.1Z" stroke-width=".16"/>
+      </g>
+      ${corner}<g transform="translate(0 57.5) scale(1 -1)">${corner}</g>
+      <g transform="translate(82.9 0) scale(-1 1)">${corner}<g transform="translate(0 57.5) scale(1 -1)">${corner}</g></g>
+      ${wing}<g transform="translate(82.9 0) scale(-1 1)">${wing}</g>
+      <path transform="translate(41.45 26.7) scale(1.73 1)" stroke="${accent}" stroke-width=".16" d="${rays}"/>
+      <ellipse cx="41.45" cy="26.7" rx="25" ry="14.45" fill="none" stroke="${accent}" stroke-width=".4"/>
+      <ellipse cx="41.45" cy="26.7" rx="24" ry="13.7" fill="${paper}"/>
+      <g transform="translate(21.575 15.2) scale(.75)">${locomotiveArt(colors)}</g>
+      <g text-anchor="middle" font-weight="bold">
+        <text x="41.65" y="8.25" style="font-family:Arial,sans-serif;fill:${paper}" font-size="2.39" letter-spacing=".5">DESTINATION TICKET</text>
+        ${name}
+      </g>
+    </g>`;
+  }
   function ticketSheets(board){
-    const pages=[];
-    for(let offset=0;offset<(board.tickets||[]).length;offset+=8){
-      let cards='',guides='';
-      for(let i=0;i<8&&offset+i<board.tickets.length;i++){
-        const {paperWidth,paperHeight,border}=ticketSize;
+    const pages=[],tickets=board.tickets||[];
+    if(!tickets.length)return pages;
+    const {paperWidth,paperHeight,border}=ticketSize;
+    const back=ticketBack(board);
+    const sheet=content=>`<svg xmlns="http://www.w3.org/2000/svg" width="215.9mm" height="279.4mm" viewBox="0 0 215.9 279.4"><rect width="215.9" height="279.4" fill="white"/>${content}</svg>`;
+    for(let offset=0;offset<tickets.length;offset+=8){
+      let fronts='',backs='',guides='';
+      for(let i=0;i<8&&offset+i<tickets.length;i++){
+        const ticket=tickets[offset+i];
         const x=17.55+(i%2)*91.9+border,y=8.2+Math.floor(i/2)*66.5+border;
-        const card=ticketCard(board,board.tickets[offset+i]).replace(`width="${paperWidth}mm" height="${paperHeight}mm"`,`width="${paperWidth}" height="${paperHeight}"`);
-        cards+=`<g class="ticket-slot" data-ticket-id="${escape(board.tickets[offset+i].id)}" transform="translate(${x} ${y})">${card}</g>`;
+        const card=ticketCard(board,ticket).replace(`width="${paperWidth}mm" height="${paperHeight}mm"`,`width="${paperWidth}" height="${paperHeight}"`);
+        fronts+=`<g class="ticket-slot" data-ticket-id="${escape(ticket.id)}" transform="translate(${x} ${y})">${card}</g>`;
+        // Long-edge duplex reflects the slot across the page, keeping the artwork upright.
+        const backX=215.9-x-paperWidth;
+        backs+=`<g transform="translate(${backX} ${y})">${back}</g>`;
         for(const [cx,cy]of [[x,y],[x+paperWidth,y],[x,y+paperHeight],[x+paperWidth,y+paperHeight]])guides+=`<path d="M${cx-1.2} ${cy} H${cx-.4} M${cx+.4} ${cy} H${cx+1.2} M${cx} ${cy-1.2} V${cy-.4} M${cx} ${cy+.4} V${cy+1.2}"/>`;
       }
-      pages.push(`<svg xmlns="http://www.w3.org/2000/svg" width="215.9mm" height="279.4mm" viewBox="0 0 215.9 279.4"><rect width="215.9" height="279.4" fill="white"/>${cards}<g class="paper-cut-guides" fill="none" stroke="#9aa2a9" stroke-width=".15">${guides}</g></svg>`);
-    }return pages;
+      pages.push(sheet(fronts+`<g class="paper-cut-guides" fill="none" stroke="#9aa2a9" stroke-width=".15">${guides}</g>`),sheet(backs));
+    }
+    return pages;
   }
-  function ticketHTML(board){return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${escape(board.title)} — Tickets</title><style>@page{size:letter portrait;margin:0}body{margin:0;background:#eaf0f4;font-family:Arial,sans-serif}.toolbar{padding:16px;text-align:center}.toolbar button{padding:10px;font-size:16px}.page{width:215.9mm;height:279.4mm;margin:12px auto;background:white;break-inside:avoid;break-after:page}.page:last-child{break-after:auto}.page>svg{display:block;width:215.9mm;height:279.4mm}@media print{body{background:white}.toolbar{display:none}.page{margin:0}}</style></head><body><div class="toolbar"><button onclick="window.print()">Print / Save as PDF</button><p>US Letter portrait · actual size / 100% · disable headers and footers</p><p>Cut paper to 82.9 × 57.5 mm using the guides. Laminate with at least 6 mm between inserts, then trim the film to 88.9 × 63.5 mm (3.5 × 2.5 inches), leaving 3 mm of clear film on every side.</p></div>${ticketSheets(board).map(page=>`<section class="page">${page}</section>`).join('')}</body></html>`;}
+  function ticketHTML(board){return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${escape(board.title)} — Tickets</title><style>@page{size:letter portrait;margin:0}body{margin:0;background:#eaf0f4;font-family:Arial,sans-serif}.toolbar{padding:16px;text-align:center}.toolbar button{padding:10px;font-size:16px}.page{width:215.9mm;height:279.4mm;margin:12px auto;background:white;break-inside:avoid;break-after:page}.page:last-child{break-after:auto}.page>svg{display:block;width:215.9mm;height:279.4mm}@media print{body{background:white}.toolbar{display:none}.page{margin:0;print-color-adjust:exact;-webkit-print-color-adjust:exact}}</style></head><body><div class="toolbar"><button onclick="window.print()">Print / Save as PDF</button><p>Print double-sided on US Letter portrait at 100% (actual size). Flip on the long edge and turn off headers and footers. Odd pages are fronts and even pages are backs. For fronts only, print odd pages single-sided.</p><p>Cut paper to 82.9 × 57.5 mm using the guides on the front. Laminate with at least 6 mm between inserts, then trim the film to 88.9 × 63.5 mm (3.5 × 2.5 inches), leaving 3 mm of clear film on every side.</p></div>${ticketSheets(board).map(page=>`<section class="page">${page}</section>`).join('')}</body></html>`;}
   const scoreSpiralPoint=(()=>{
     const rx=93,ry=84,radius=76,pitch=16.5,h=rx-radius,v=ry-radius;
     const line=(x,y,tx,ty,length)=>({length,at:d=>({x:x+tx*d,y:y+ty*d,tx,ty,nx:ty,ny:-tx,curvature:0})});
@@ -1301,63 +1389,63 @@ const BoardCore = (() => {
     const step=length/301;
     return Array.from({length:301},(_,score)=>({score,frame:at((score+.5)*step),edge:[0,.5,1].map(part=>at((score+part)*step))}));
   }
-  function scoreboardEmblem({teal,brass,ivory}){
-    const fir=(x,y,s)=>`<path fill="${teal}" transform="translate(${x} ${y}) scale(${s})" d="M0-11l-2 4.6 1.1-.35-2 3.55 1.55-.45L-3.6-.4H-.32V1h.64V-.4H3.6L1.45-3.8l1.6.6-2.1-3.6 1 .4Z"/>`;
+  function locomotiveArt({ink,accent,paper,grid}){
+    const fir=(x,y,s)=>`<path fill="${ink}" transform="translate(${x} ${y}) scale(${s})" d="M0-11l-2 4.6 1.1-.35-2 3.55 1.55-.45L-3.6-.4H-.32V1h.64V-.4H3.6L1.45-3.8l1.6.6-2.1-3.6 1 .4Z"/>`;
     function wheel(x,r){
       const spokes=Array.from({length:6},(_,i)=>`<path transform="rotate(${i*30})" d="M0 ${.5-r}V${r-.5}"/>`).join('');
       return `<g transform="translate(${x} ${26-r})">
-        <circle r="${r}" fill="${teal}"/>
-        <circle r="${r-.5}" fill="none" stroke="${ivory}" stroke-width=".24"/>
-        <g stroke="${ivory}" stroke-width=".18">${spokes}</g>
-        <circle r=".65" fill="${brass}"/>
+        <circle r="${r}" fill="${ink}"/>
+        <circle r="${r-.5}" fill="none" stroke="${paper}" stroke-width=".24"/>
+        <g stroke="${paper}" stroke-width=".18">${spokes}</g>
+        <circle r=".65" fill="${accent}"/>
       </g>`;
     }
-    return `<g id="scoreboard-locomotive" aria-hidden="true" transform="translate(88 164) scale(.92)">
-      <circle cx="34" cy="9" r="5.4" fill="#deb573"/>
-      <path fill="#c6d2c6" d="M.5 20 9 9l4 3 9-10 9 10 5-4 5 4 3-2 9 10Z"/>
-      <path fill="${ivory}" d="M15 10 22 2l7 8-5-3 .2 2-2.6-3-3 4 1-3Z"/>
-      <path fill="#85a298" d="M0 20 10 14l4 2 6-3 3 1 5-4 5.4 4L42 8l11 12-29 1Z"/>
-      <path fill="${ivory}" d="M36 12 42 8l5 5-4-2 .5 2-2-2.7-1.6 1.9 .1-1.6Z"/>
+    return `
+      <circle cx="34" cy="9" r="5.4" fill="${accent}" opacity=".75"/>
+      <path fill="${grid}" opacity=".3" d="M.5 20 9 9l4 3 9-10 9 10 5-4 5 4 3-2 9 10Z"/>
+      <path fill="${paper}" d="M15 10 22 2l7 8-5-3 .2 2-2.6-3-3 4 1-3Z"/>
+      <path fill="${grid}" opacity=".72" d="M0 20 10 14l4 2 6-3 3 1 5-4 5.4 4L42 8l11 12-29 1Z"/>
+      <path fill="${paper}" d="M36 12 42 8l5 5-4-2 .5 2-2-2.7-1.6 1.9 .1-1.6Z"/>
       ${fir(4,22,.82)}${fir(7.8,22,1.25)}${fir(12.1,22,.74)}${fir(45.8,22,1.05)}${fir(50,22,.78)}
-      <g fill="${teal}" stroke-linejoin="round">
+      <g fill="${ink}" stroke-linejoin="round">
         <path d="M8 26h38l3 .45H5ZM12 28h29l3 .35H9Z"/>
-        <path stroke="${ivory}" stroke-width=".55" d="M9 22v-5h2q2-3 6 0h2v5ZM20 22v-9h-1v-1h10v1h-1v3h2v-2q1-1.8 2.6 0v2h2.8v-3l-1.1-1.5V10h5.5v1.5L38.7 13v3h2v5l3 4h-2l-3-3Z"/>
-        <path fill="${ivory}" d="M21.5 14h2v3h-2zm3.4 0H27v3h-2.1Z"/>
-        <path stroke="${brass}" stroke-width=".6" d="M10.4 18.4H18m3 1h19M35.2 12h3.7M35.4 15h3.3"/>
-        <path fill="${teal}" d="M36.7 9C35 5 31 6 28 3q4 1 6 1.3T37.8 9ZM32 2q5.4.2 6.8 4.7Q36 3.3 32 2Z"/>
+        <path stroke="${paper}" stroke-width=".55" d="M9 22v-5h2q2-3 6 0h2v5ZM20 22v-9h-1v-1h10v1h-1v3h2v-2q1-1.8 2.6 0v2h2.8v-3l-1.1-1.5V10h5.5v1.5L38.7 13v3h2v5l3 4h-2l-3-3Z"/>
+        <path fill="${paper}" d="M21.5 14h2v3h-2zm3.4 0H27v3h-2.1Z"/>
+        <path stroke="${accent}" stroke-width=".6" d="M10.4 18.4H18m3 1h19M35.2 12h3.7M35.4 15h3.3"/>
+        <path fill="${ink}" d="M36.7 9C35 5 31 6 28 3q4 1 6 1.3T37.8 9ZM32 2q5.4.2 6.8 4.7Q36 3.3 32 2Z"/>
       </g>
       ${wheel(11.5,1.9)}${wheel(16.5,1.9)}${wheel(23.5,3.1)}${wheel(30.3,3.1)}${wheel(35.7,1.9)}${wheel(40,1.9)}
-      <path stroke="${brass}" stroke-width=".65" d="M23.5 23h6.8"/>
-    </g>`;
+      <path stroke="${accent}" stroke-width=".65" d="M23.5 23h6.8"/>
+    `;
   }
   function trackingSheet(board){
-    const colors={teal:'#194546',brass:'#b28345',ivory:'#fcf9f0',greige:'#eae6dc',grid:'#5b706c'};
-    const {teal,brass,ivory,greige,grid}=colors;
+    const colors=themeFor(board);
+    const {ink,frame=ink,accent,paper,shade,grid,caption}=colors;
     const f=n=>Number(n.toFixed(3));
-    const diamond=(x,y,r)=>`<path fill="${brass}" d="M${x} ${f(y-r)}l${r} ${r} -${r} ${r} -${r} -${r}Z"/>`;
+    const diamond=(x,y,r)=>`<path fill="${accent}" d="M${x} ${f(y-r)}l${r} ${r} -${r} ${r} -${r} -${r}Z"/>`;
     let out=`<svg xmlns="http://www.w3.org/2000/svg" class="scoreboard-sheet" width="215.9mm" height="279.4mm" viewBox="0 0 215.9 279.4" role="img" aria-label="Five-player train and score tracking sheet">
       <title>Scoreboard</title>
       <desc>Letter portrait. Five 45-train counters and five parallel squircle spiral score lanes with a shared number row from 0 through 300.</desc>
       <style>
-        .scoreboard-sheet text{font-family:Arial,sans-serif;fill:${teal}}
+        .scoreboard-sheet text{font-family:Arial,sans-serif;fill:${ink}}
         .scoreboard-sheet .score-number{font-size:1.5px;text-anchor:middle;dominant-baseline:central}
         .scoreboard-sheet .score-number.major{font-size:1.6px;font-weight:700}
         .scoreboard-sheet .serif{font-family:Georgia,serif;font-weight:bold}
       </style>
-      <rect width="215.9" height="279.4" fill="${ivory}"/>
+      <rect width="215.9" height="279.4" fill="${paper}"/>
       <defs>
         <g id="scoreboard-corner">
-          <path d="M5.5 28V5.5H28M8 27V13Q13 13 13 8H27" stroke="${teal}" stroke-width=".45" fill="none"/>
+          <path d="M5.5 28V5.5H28M8 27V13Q13 13 13 8H27" stroke="${frame}" stroke-width=".45" fill="none"/>
           ${diamond(9,9,1.45)}
-          <path d="M11.4 21V15Q15 15 15 11.4H21" stroke="${brass}" stroke-width=".33" fill="none"/>
+          <path d="M11.4 21V15Q15 15 15 11.4H21" stroke="${accent}" stroke-width=".33" fill="none"/>
         </g>
-        <g id="scoreboard-wing" fill="${brass}">
+        <g id="scoreboard-wing" fill="${accent}">
           <path d="M26 14.1H74L71.3 15.1H28ZM36 16.3H71L68.4 17H38ZM46 18.2H67.7L66 18.7H48Z"/>
           ${diamond(76,15.8,1.4)}
         </g>
       </defs>
-      <path d="M28 5.5H187.9M28 273.9H187.9M5.5 28V251.4M210.4 28V251.4" fill="none" stroke="${teal}" stroke-width=".45"/>
-      <path d="M27 8H188.9M27 271.4H188.9M8 27V252.4M207.9 27V252.4" fill="none" stroke="${teal}" stroke-width=".22"/>
+      <path d="M28 5.5H187.9M28 273.9H187.9M5.5 28V251.4M210.4 28V251.4" fill="none" stroke="${frame}" stroke-width=".45"/>
+      <path d="M27 8H188.9M27 271.4H188.9M8 27V252.4M207.9 27V252.4" fill="none" stroke="${frame}" stroke-width=".22"/>
       <use href="#scoreboard-corner"/>
       <use href="#scoreboard-corner" transform="translate(215.9 0) scale(-1 1)"/>
       <use href="#scoreboard-corner" transform="translate(0 279.4) scale(1 -1)"/>
@@ -1371,12 +1459,12 @@ const BoardCore = (() => {
       out+=`<g id="tracking-player-${player+1}-trains"><text x="14" y="${y+3.2}" font-size="2.55" class="serif">Player ${player+1}</text>`;
       for(let train=0;train<45;train++){
         const x=29+train*(trainWidth+.55)+Math.floor(train/5)*.9;
-        out+=`<rect id="tracking-player-${player+1}-train-${train+1}" x="${f(x)}" y="${f(y)}" width="${f(trainWidth)}" height="4.8" rx=".55" fill="white" stroke="#687b76" stroke-width=".22"/>`;
+        out+=`<rect id="tracking-player-${player+1}-train-${train+1}" x="${f(x)}" y="${f(y)}" width="${f(trainWidth)}" height="4.8" rx=".55" fill="white" stroke="${grid}" stroke-width=".22"/>`;
       }out+='</g>';
     }
-    out+=`<path d="M14 64.5H85M130.9 64.5H201.9" stroke="${brass}" stroke-width=".32"/>
+    out+=`<path d="M14 64.5H85M130.9 64.5H201.9" stroke="${accent}" stroke-width=".32"/>
       ${diamond(87.4,64.5,.9)}${diamond(128.5,64.5,.9)}
-      <text x="108.2" y="65.35" text-anchor="middle" letter-spacing=".48" style="fill:#855c2a;font-weight:700" font-size="2.3">45 TRAINS PER PLAYER</text>`;
+      <text x="108.2" y="65.35" text-anchor="middle" letter-spacing=".48" style="fill:${caption};font-weight:700" font-size="2.3">45 TRAINS PER PLAYER</text>`;
     // Centre the full spiral and its illustration inside the Letter frame.
     out+='<g transform="translate(-4.125 3.2)">';
     const cells=scoreSpiral(),lane=2.4;
@@ -1385,10 +1473,10 @@ const BoardCore = (() => {
     out+='<g id="shared-score-numbers" aria-label="Shared score row, 0 to 300">';
     for(const cell of cells){
       const center=point(cell.frame,-7.2);let angle=Math.atan2(cell.frame.ty,cell.frame.tx)*180/Math.PI;if(angle>90)angle-=180;if(angle< -90)angle+=180;
-      out+=`<g data-score-label="${cell.score}"><path d="${cellPath(cell,-7.2)}" fill="${greige}" stroke="${grid}" stroke-width=".12"/><text class="score-number${cell.score%5===0?' major':''}" transform="translate(${f(center.x)} ${f(center.y)}) rotate(${f(angle)})">${cell.score}</text></g>`;
+      out+=`<g data-score-label="${cell.score}"><path d="${cellPath(cell,-7.2)}" fill="${shade}" stroke="${grid}" stroke-width=".12"/><text class="score-number${cell.score%5===0?' major':''}" transform="translate(${f(center.x)} ${f(center.y)}) rotate(${f(angle)})">${cell.score}</text></g>`;
     }out+='</g>';
     for(let player=0;player<5;player++){
-      const fill=player%2===0?'white':greige;
+      const fill=player%2===0?'white':shade;
       out+=`<g id="tracking-player-${player+1}-scores" aria-label="Player ${player+1}, scores 0 to 300">`;
       for(const cell of cells){
         const offset=(player-2)*lane;
@@ -1397,17 +1485,16 @@ const BoardCore = (() => {
     }
     const start=cells[0].edge[0];
     out+=`<g transform="translate(107.95 77.6)">
-      <rect x="-9.5" y="-3.3" width="19" height="5.8" rx="2.9" fill="${teal}"/>
+      <rect x="-9.5" y="-3.3" width="19" height="5.8" rx="2.9" fill="${ink}"/>
       <text x="-2.1" y=".5" style="fill:white" font-size="2.4" letter-spacing=".3" text-anchor="middle" font-weight="bold">START</text>
-      <path d="M3.3 -.4h4m-1.5-1.4L7.3-.4 5.8 1" stroke="${ivory}" stroke-width=".4" fill="none"/>
+      <path d="M3.3 -.4h4m-1.5-1.4L7.3-.4 5.8 1" stroke="${paper}" stroke-width=".4" fill="none"/>
     </g>`;
     for(let player=0;player<5;player++)out+=`<text x="${f(start.x-1.2)}" y="${f(start.y+start.ny*(player-2)*lane)}" text-anchor="end" dominant-baseline="central" font-size="1.5" font-weight="700">P${player+1}</text>`;
-    out+=scoreboardEmblem(colors)+'</g></svg>';
+    out+=`<g id="scoreboard-locomotive" aria-hidden="true" transform="translate(88 164) scale(.92)">${locomotiveArt(colors)}</g></g></svg>`;
     return out;
   }
   function trackingHTML(board){return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Scoreboard</title><style>@page{size:letter portrait;margin:0}body{margin:0;background:#e6e2dc;font-family:Arial,sans-serif}.toolbar{text-align:center;padding:16px}button{font:inherit;padding:10px 16px}.page{width:215.9mm;height:279.4mm;margin:0 auto;background:white}.page>svg{display:block;width:100%;height:100%}@media print{.toolbar{display:none}body{background:white}.page{margin:0;break-inside:avoid}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}</style></head><body><div class="toolbar"><button onclick="window.print()">Print / Save as PDF</button><p>US Letter portrait · 100% / actual size · disable headers and footers · enable background graphics</p></div><main class="page">${trackingSheet(board)}</main></body></html>`;}
-  function components(board){const unseen=new Set(board.cities.map(c=>c.id));let count=0;while(unseen.size){count++;const stack=[unseen.values().next().value];unseen.delete(stack[0]);while(stack.length){const id=stack.pop();for(const r of board.routes){const next=r.from===id?r.to:r.to===id?r.from:null;if(next&&unseen.delete(next))stack.push(next);}}}return count;}
-  return {paperSizes,size,details,station,compassPlacement,cityNameLines,cityNameText,cityLabelMetrics,mapArea,cityBounds,scaleFromSlider,sliderFromScale,emptyTerrain,terrainState,cleanSvgAsset,terrainPlacement,terrainZoomFromSlider,terrainSliderFromZoom,resizeBoard,scaleMap,mapPrintCSS,palette,trackFill,targets,empty,escape,copy,peers,connections,separateConnection,emptyLane,setTrackCount,bendTracks,setLength,validate,geometry,nearestParameter,draggedBend,countBadge,badgeFrame,moveRouteBadge,routeBadges,layout,pinLabels,content,svg,shortestDistance,ticketSize,ticketMap,ticketCard,ticketSheets,ticketHTML,scoreSpiralPoint,scoreSpiral,trackingSheet,trackingHTML,components};
+  return {themes,themeFor,paperSizes,size,details,station,titlePlacement,cityNameLines,cityNameText,cityLabelMetrics,mapArea,cityBounds,scaleFromSlider,sliderFromScale,emptyTerrain,terrainState,supportsMapTheme,cleanSvgAsset,terrainPlacement,terrainZoomFromSlider,terrainSliderFromZoom,resizeBoard,scaleMap,mapPrintCSS,palette,trackFill,targets,empty,escape,copy,peers,connections,separateConnection,emptyLane,setTrackCount,bendTracks,setCounterPosition,setLength,validate,geometry,nearestParameter,draggedBend,countBadge,layout,pinLabels,content,svg,shortestDistance,ticketSize,ticketMap,ticketCard,ticketSheets,ticketHTML,scoreSpiralPoint,scoreSpiral,trackingSheet,trackingHTML,components};
 })();
 </script>
 <script id="board-app">
@@ -1415,7 +1502,7 @@ const BoardCore = (() => {
   'use strict';
   const C=BoardCore,$=id=>document.getElementById(id),canvas=$('canvas'),storageKey='train-board-studio-v1';
   const browserProjectsKey='train-board-studio-projects-v1';
-  let board=C.empty(),selectedCities=[],selectedRoute=null,drag=null,undo=[],redo=[],serial=0,backgroundBefore=null,selectedTicketId=null;
+  let board=C.empty(),selectedCities=[],selectedRoute=null,drag=null,undo=[],redo=[],serial=0,selectedTicketId=null;
 
   let placingCity=null;
   const tabs=[...document.querySelectorAll('[role="tab"]')];
@@ -1481,6 +1568,11 @@ const BoardCore = (() => {
     if(undo.length>100)undo.shift();
     redo=[];persist();
   }
+  function loadBoard(data){
+    const loaded=C.validate(data);
+    C.pinLabels(loaded);
+    return loaded;
+  }
   function openBoard(loaded,name=''){
     const before=snapshot(),previous=activeProject;
     activeProject={name,saved:name?JSON.stringify(loaded):null};
@@ -1489,6 +1581,8 @@ const BoardCore = (() => {
   }
   function edit(fn){const before=snapshot();fn();record(before);render();}
   function clearSelection(){selectedCities=[];selectedRoute=null;}
+  const cityById=id=>board.cities.find(c=>c.id===id);
+  const pairName=(from,to)=>[from,to].map(id=>C.cityNameText(cityById(id).name)).join(' – ');
   const currentRoute=()=>board.routes.find(r=>r.id===selectedRoute);
   function draw(){
     $('map-history').classList.toggle('ticket-history',inTickets());
@@ -1498,23 +1592,30 @@ const BoardCore = (() => {
     const paper=C.size(board);canvas.setAttribute('viewBox',`0 0 ${paper.width} ${paper.height}`);$('map-sheet').style.aspectRatio=`${paper.width}/${paper.height}`;
     const interactive=!placingCity&&inElements();
     // The print SVG shares this document and needs its own visible clip path.
-    canvas.innerHTML=C.content(board,interactive,'editor-frame-clip');
+    canvas.innerHTML=C.content(board,interactive,'editor-paper-clip');
     const surface=canvas.querySelector('#map-surface');
-    if(!$('panel-Board').hidden&&board.showCompass){
-      const {x,y,scale}=C.compassPlacement(board);
-      surface.insertAdjacentHTML('beforeend',`<circle data-compass="" cx="${x}" cy="${y}" r="${29*scale}" fill="transparent" style="cursor:grab"><title>Drag compass rose</title></circle>`);
+    const heading=canvas.querySelector('#heading');
+    if(heading&&!$('panel-Board').hidden){
+      const {w,h}=C.titlePlacement(board);
+      heading.insertAdjacentHTML('beforeend',`<rect data-title-box="" x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="1"><title>Drag to move the title or click to edit</title></rect>`);
     }
     canvas.style.cursor=canMoveBackground()?(drag?.background?'grabbing':'grab'):'';
     if(placingCity){
       canvas.style.cursor='crosshair';
-      surface.insertAdjacentHTML('beforeend',`<g id="city-preview" opacity=".85" visibility="hidden" pointer-events="none">${C.station(0,0,C.details(board))}</g>`);
+      surface.insertAdjacentHTML('beforeend',`<g id="city-preview" opacity=".85" visibility="hidden" pointer-events="none">${C.station(board,0,0,C.details(board))}</g>`);
     }
-    $('empty-note').hidden=!!placingCity||board.cities.length>0||C.terrainState(board).type!=='none';
+    $('empty-note').hidden=!!placingCity||!!heading||board.cities.length>0||C.terrainState(board).type!=='none';
     if(!interactive)return;
     const e=C.escape;let overlay='<g id="editor-selection" fill="none" pointer-events="none">';
-    for(const cid of selectedCities){const c=board.cities.find(c=>c.id===cid);if(c)overlay+=`<circle cx="${c.x}" cy="${c.y}" r="${4.3*C.details(board)}" stroke="#028f9c" stroke-width="${.8*C.details(board)}"/>`;}
-    if(selectedCities.length===2){const a=board.cities.find(c=>c.id===selectedCities[0]),b=board.cities.find(c=>c.id===selectedCities[1]);overlay+=`<path d="M${a.x},${a.y} L${b.x},${b.y}" stroke="#028f9c" stroke-width=".65" stroke-dasharray="2 2"/>`;}
-    const r=currentRoute();if(inElements()&&r){const g=C.geometry(board,r);canvas.querySelector('#route-length-labels').insertAdjacentHTML('beforebegin',`<path d="${g.d}" fill="none" stroke="#02a2b2" stroke-width="5" opacity=".2" pointer-events="none"/>`);}
+    const selected=selectedCities.map(cityById),scale=C.details(board);
+    for(const c of selected){
+      if(c)overlay+=`<circle cx="${c.x}" cy="${c.y}" r="${4.3*scale}" stroke="#028f9c" stroke-width="${.8*scale}"/>`;
+    }
+    if(selected.length===2){
+      const [a,b]=selected;
+      overlay+=`<path d="M${a.x},${a.y} L${b.x},${b.y}" stroke="#028f9c" stroke-width=".65" stroke-dasharray="2 2"/>`;
+    }
+    const r=currentRoute();if(r){const g=C.geometry(board,r);canvas.querySelector('#route-length-labels').insertAdjacentHTML('beforebegin',`<path d="${g.d}" fill="none" stroke="#02a2b2" stroke-width="5" opacity=".2" pointer-events="none"/>`);}
     surface.insertAdjacentHTML('beforeend',overlay+'</g>');
   }
   function paintTerrain(){
@@ -1527,11 +1628,13 @@ const BoardCore = (() => {
     $('map-redo').disabled=!redo.length;
     if(document.activeElement!==$('board-title'))$('board-title').value=board.title;
     $('show-title').checked=board.showTitle!==false;
-    $('show-border').checked=board.showBorder;$('show-compass').checked=board.showCompass;
     $('trackers').checked=board.trackers;$('scoring').checked=board.scoring;
-    syncBackgroundOptions();
+    syncTheme();
     const terrain=C.terrainState(board);
     $('terrain-controls').hidden=$('reset-terrain').hidden=terrain.type==='none';
+    const applyTheme=$('apply-map-theme');
+    applyTheme.parentElement.hidden=!C.supportsMapTheme(terrain.asset);
+    applyTheme.checked=terrain.applyTheme;
     $('upload-terrain').hidden=!!terrain.asset;
     $('remove-terrain').hidden=!terrain.asset;
     // Older projects may have saved an SVG while displaying only the solid color.
@@ -1549,13 +1652,16 @@ const BoardCore = (() => {
     if(r)showConnections(r.from,r.to);
     else if(twoCities)showConnections(...selectedCities);
     if(oneCity&&document.activeElement!==$('rename')){
-      const c=board.cities.find(c=>c.id===selectedCities[0]);
+      const c=cityById(selectedCities[0]);
       $('rename').value=C.cityNameLines(c.name).join('\\n');
     }
-    $('city-count').textContent=board.cities.length;$('route-count').textContent=board.routes.length;
+    $('city-count').textContent=board.cities.length;
+    $('route-count').textContent=board.routes.length;
+    const counts=Array(8).fill(0);
+    for(const route of board.routes)counts[Math.min(route.length,7)]++;
     let html='<span class="muted">Length</span><span class="muted">Routes</span><span class="muted">Target</span>';
-    for(let i=1;i<=6;i++){const count=board.routes.filter(r=>r.length===i).length;html+=`<span>${i} train${i===1?'':'s'}</span><span class="${count===C.targets[i]?'match':''}">${count}</span><span>${C.targets[i]}</span>`;}
-    const custom=board.routes.filter(r=>r.length>6).length;if(custom)html+=`<span>Custom</span><span>${custom}</span><span>—</span>`;$('counts').innerHTML=html;
+    for(let i=1;i<=6;i++){const count=counts[i];html+=`<span>${i} train${i===1?'':'s'}</span><span class="${count===C.targets[i]?'match':''}">${count}</span><span>${C.targets[i]}</span>`;}
+    const custom=counts[7];if(custom)html+=`<span>Custom</span><span>${custom}</span><span>—</span>`;$('counts').innerHTML=html;
   }
   function renderTickets(){
     $('print-tickets').disabled=$('export-tickets').disabled=!board.tickets.length;
@@ -1633,8 +1739,8 @@ const BoardCore = (() => {
       previewCity(event);
       return;
     }
-    if(event.target.closest('[data-compass]')){
-      drag={pointer:event.pointerId,compass:C.compassPlacement(board),start:point(event),moved:false,before:snapshot()};
+    if(event.target.closest('[data-title-box]')){
+      drag={pointer:event.pointerId,title:C.titlePlacement(board),start:point(event),moved:false,before:snapshot()};
       canvas.setPointerCapture(event.pointerId);canvas.style.cursor='grabbing';return;
     }
     if(canMoveBackground()){
@@ -1642,14 +1748,13 @@ const BoardCore = (() => {
       canvas.setPointerCapture(event.pointerId);canvas.style.cursor='grabbing';return;
     }
     if(!inElements())return;
-    const city=event.target.closest('[data-city]')?.dataset.city,label=event.target.closest('[data-city-label]')?.dataset.cityLabel,handle=event.target.closest('[data-handle]')?.dataset.handle,route=event.target.closest('[data-route]')?.dataset.route,special=event.target.closest('[data-special-badge]')?.dataset.specialBadge;
+    const city=event.target.closest('[data-city]')?.dataset.city,label=event.target.closest('[data-city-label]')?.dataset.cityLabel,route=event.target.closest('[data-route]')?.dataset.route;
     const p=point(event);
-    drag={pointer:event.pointerId,city,label,handle,route,special,start:p,last:p,moved:false,before:snapshot(),positions:city?C.copy(board.cities.find(c=>c.id===city)):null};
-    if(special)drag.badgePosition=C.routeBadges(board,board.routes.find(r=>r.id===route)).find(b=>b.kind===special);
-    if(!city&&!special&&(handle||route)){
-      const r=board.routes.find(r=>r.id===(handle||route));
+    drag={pointer:event.pointerId,city,label,route,start:p,moved:false,before:snapshot(),positions:city?C.copy(cityById(city)):null};
+    if(!city&&route){
+      const r=board.routes.find(r=>r.id===route);
       drag.geometry=C.geometry(board,r);drag.initialBend=r.bend;
-      drag.t=handle ? 0.5 : C.nearestParameter(drag.geometry,p);
+      drag.t=C.nearestParameter(drag.geometry,p);
     }
     canvas.setPointerCapture(event.pointerId);
   });
@@ -1661,23 +1766,17 @@ const BoardCore = (() => {
     if(!drag||drag.pointer!==event.pointerId)return;const p=point(event);if(Math.hypot(p.x-drag.start.x,p.y-drag.start.y)>.9)drag.moved=true;
     if(!drag.moved)return;
     const {width,height}=C.size(board);
-    if(drag.compass){
-      const position={x:(drag.compass.x+p.x-drag.start.x)/width,y:(drag.compass.y+p.y-drag.start.y)/height};
-      const {x,y,scale}=C.compassPlacement(board,position);
-      board.compass={x:x/width,y:y/height};
-      canvas.querySelector('#compass-rose').setAttribute('transform',`translate(${x} ${y}) scale(${scale})`);
+    if(drag.title){
+      const position={x:(drag.title.x+p.x-drag.start.x)/width,y:(drag.title.y+p.y-drag.start.y)/height};
+      const {x,y}=C.titlePlacement(board,position);
+      board.titlePosition={x:x/width,y:y/height};
+      canvas.querySelector('#heading').setAttribute('transform',`translate(${x} ${y})`);
     }
     else if(drag.background){
       board.terrain.x=drag.terrainStart.x+p.x-drag.start.x;board.terrain.y=drag.terrainStart.y+p.y-drag.start.y;paintTerrain();
     }
-    else if(drag.special){
-      const r=board.routes.find(r=>r.id===drag.route),b=drag.badgePosition;
-      const area=C.mapArea(board),edge=.3*C.details(board);
-      const position={x:Math.max(area.left+b.width/2+edge,Math.min(area.right-b.width/2-edge,b.x+p.x-drag.start.x)),y:Math.max(area.top+b.height/2+edge,Math.min(area.bottom-b.height/2-edge,b.y+p.y-drag.start.y))};
-      C.moveRouteBadge(board,r,drag.special,position);clearSelection();selectedRoute=r.id;draw();
-    }
     else if(drag.label){
-      const c=board.cities.find(c=>c.id===drag.label),s=C.details(board),anchor=c.labelAnchor||'middle';
+      const c=cityById(drag.label),s=C.details(board),anchor=c.labelAnchor||'middle';
       const {width:w,height:h}=C.cityLabelMetrics(c.name,s);
       const left=anchor==='middle'?w/2:anchor==='end'?w:0,right=anchor==='middle'?w/2:anchor==='start'?w:0;
       const area=C.mapArea(board),halo=.65*s;
@@ -1685,13 +1784,12 @@ const BoardCore = (() => {
       const y=Math.max(area.top+3.85*s,Math.min(area.bottom+2.55*s-h,c.y+drag.positions.labelDY+p.y-drag.start.y));
       c.labelDX=x-c.x;c.labelDY=y-c.y;draw();
     }
-    else if(drag.city){const c=board.cities.find(c=>c.id===drag.city),bounds=C.cityBounds(board);c.x=Math.max(bounds.left,Math.min(bounds.right,drag.positions.x+p.x-drag.start.x));c.y=Math.max(bounds.top,Math.min(bounds.bottom,drag.positions.y+p.y-drag.start.y));draw();}
-    else if(drag.handle||drag.route){
-      const rid=drag.handle||drag.route,r=board.routes.find(r=>r.id===rid);
+    else if(drag.city){const c=cityById(drag.city),bounds=C.cityBounds(board);c.x=Math.max(bounds.left,Math.min(bounds.right,drag.positions.x+p.x-drag.start.x));c.y=Math.max(bounds.top,Math.min(bounds.bottom,drag.positions.y+p.y-drag.start.y));draw();}
+    else if(drag.route){
+      const rid=drag.route,r=board.routes.find(r=>r.id===rid);
       C.bendTracks(board,r,C.draggedBend(drag.geometry,drag.initialBend,drag.start,p,drag.t));
       clearSelection();selectedRoute=rid;draw();showConnections(r.from,r.to);
     }
-    drag.last=p;
   });
   function endDrag(event,cancelled=false){
     if(!drag||drag.pointer!==event.pointerId)return;const state=drag;drag=null;if(canvas.hasPointerCapture(event.pointerId))canvas.releasePointerCapture(event.pointerId);
@@ -1701,13 +1799,17 @@ const BoardCore = (() => {
       else $('city-preview').setAttribute('visibility','hidden');
       return;
     }
-    if(state.compass&&!state.moved){draw();return;}
+    if(state.title&&!state.moved){
+      draw();
+      if(!cancelled){$('board-title').focus();$('board-title').select();}
+      return;
+    }
     if(state.background&&!state.moved){canvas.style.cursor='grab';return;}
     if(cancelled){board=JSON.parse(state.before);render();return;}
     if(state.moved){if(state.city){clearSelection();selectedCities=[state.city];}record(state.before);render();if(selectedRoute)revealSelectedConnection();return;}
     if(state.city)chooseCity(state.city);
     else if(state.route){selectTrack(state.route);message('Route selected. Edit its length, color, or curve.');}
-    else if(!state.handle){clearSelection();render();}
+    else{clearSelection();render();}
   }
   canvas.addEventListener('pointerup',event=>endDrag(event));canvas.addEventListener('pointercancel',event=>endDrag(event,true));
   const colorName=key=>key==='gray'?'Grey':key[0].toUpperCase()+key.slice(1);
@@ -1724,17 +1826,17 @@ const BoardCore = (() => {
       button.setAttribute('aria-pressed',String(index===active));
       const name='Lane '+(index+1);
       const color=lane.color?colorName(lane.color):'No color yet';
-      const water=lane.water?lane.locomotives+' locomotive'+(lane.locomotives===1?'':'s'):'No water';
-      button.title=[name,color,water].join(' · ');
+      const requirement=lane.tunnel?'Tunnel draw '+lane.tunnelDraw:lane.water?lane.locomotives+' locomotive'+(lane.locomotives===1?'':'s'):'No ferries';
+      button.title=[name,color,requirement].join(' · ');
       button.setAttribute('aria-label',button.title);
       const chip=document.createElement('span');
       chip.className='lane-color';
       if(lane.color)chip.style.background=lane.color==='white'?'white':C.palette[lane.color];
       button.replaceChildren(chip,name);
-      if(lane.water){
+      if(lane.water||lane.tunnel){
         const count=document.createElement('span');
-        count.className='lane-water';
-        count.textContent=lane.locomotives;
+        count.className=lane.tunnel?'lane-requirement lane-tunnel':'lane-requirement';
+        count.textContent=lane.tunnel?lane.tunnelDraw:lane.locomotives;
         button.append(count);
       }
       button.onclick=()=>selectTrack(lane.id);
@@ -1744,7 +1846,7 @@ const BoardCore = (() => {
   const connectionEditors=[];
   function showConnections(from,to){
     const panel=$('panel-Elements');
-    $('connection-title').textContent=[from,to].map(cid=>C.cityNameText(board.cities.find(c=>c.id===cid).name)).join(' – ');
+    $('connection-title').textContent=pairName(from,to);
     const ticketButton=$('connection-ticket');
     ticketButton.hidden=hasTicket(from,to);
     ticketButton.onclick=()=>saveTicket(from,to,C.shortestDistance(board,from,to)??1);
@@ -1807,6 +1909,23 @@ const BoardCore = (() => {
         try{setLanes(count);}catch(error){message(error.message,true);}
       };
     }
+    function bindEnd(id,key,name){
+      const button=fields[id];
+      button.onclick=()=>change(r=>{r[key]=r[key]==='to'?'from':'to';});
+      return visible=>{
+        button.hidden=!visible;
+        if(!visible)return;
+        const fromCity=cityById(lane.from);
+        const toCity=cityById(lane.to);
+        const [current,other]=lane[key]==='to'?[toCity,fromCity]:[fromCity,toCity];
+        const angle=Math.atan2(current.y-other.y,current.x-other.x);
+        button.firstElementChild.style.transform='rotate('+angle+'rad)';
+        button.title=name+' at '+C.cityNameText(current.name)+'. Move to '+C.cityNameText(other.name);
+        button.setAttribute('aria-label',button.title);
+      };
+    }
+    const syncFerryEnd=bindEnd('ferry-end','ferryEnd','Ferries');
+    const syncTunnelEnd=bindEnd('tunnel-end','tunnelEnd','Tunnel markers');
     function sync(a,b,group){
       from=a;to=b;lanes=group;
       const selected=lanes.find(r=>r.id===selectedRoute);
@@ -1818,7 +1937,9 @@ const BoardCore = (() => {
       if(!lane)return;
       for(const update of steps)update();
       syncCurve();
-      fields['track-actions'].hidden=!C.routeBadges(board,lane).length;
+      syncCounter();
+      syncFerryEnd(lane.water);
+      syncTunnelEnd(lane.tunnel&&lane.tunnelDraw!==3);
       for(const button of fields.palette.children)button.setAttribute('aria-pressed',button.dataset.color===lane.color);
       showLanePicker(picker,lanes,lane,fields['bend-controls'],fields.palette);
     }
@@ -1843,11 +1964,11 @@ const BoardCore = (() => {
       if(lane){change(r=>C.setTrackCount(board,r,count,()=>id('track')));return;}
       if(slot>2||C.connections(board,from,to).length>=2)return;
       if(board.routes.length+count>1000)throw Error('Maximum of 1,000 routes reached.');
-      const a=board.cities.find(c=>c.id===from),b=board.cities.find(c=>c.id===to);
+      const a=cityById(from),b=cityById(to);
       if(Math.hypot(a.x-b.x,a.y-b.y)<8)throw Error('Move those cities farther apart before connecting them.');
       const connectionId=id('connection');
       const group=Array.from({length:count},()=>({
-        id:id('track'),connectionId,connectionSlot:slot,from,to,color:'gray',length:2,bend:0,...C.emptyLane()
+        id:id('track'),connectionId,connectionSlot:slot,from,to,color:'gray',length:2,bend:0,counterPosition:50,...C.emptyLane()
       }));
       edit(()=>{
         board.routes.push(...group);
@@ -1881,22 +2002,18 @@ const BoardCore = (() => {
       }
       slider.oninput=()=>display(slider.valueAsNumber);
       slider.onchange=()=>commit(slider.valueAsNumber);
-      box.onfocus=()=>box.select();
-      box.onchange=()=>commit(box.valueAsNumber);
-      box.onkeydown=event=>{
-        if(event.key!=='Escape'&&event.key!=='Enter')return;
-        event.preventDefault();event.stopPropagation();
-        if(event.key==='Escape')syncStep();else commit(box.valueAsNumber);
-        box.blur();
-      };
+      bindValueBox(box,syncStep,commit);
     }
     bindStep('lengths','custom-length',()=>lane.length,n=>change(r=>C.setLength(board,r,n)));
-    bindStep('water-route','locomotives',()=>lane.locomotives,n=>change(r=>{r.locomotives=n;r.water=n>0;}));
-    bindStep('tunnel-route','tunnel-draw',()=>lane.tunnelDraw,n=>change(r=>{r.tunnelDraw=n;r.tunnel=n>0;}));
+    bindStep('water-route','locomotives',()=>lane.locomotives,n=>change(r=>{r.locomotives=n;r.water=n>0;if(r.water){r.tunnel=false;r.tunnelDraw=0;}}));
+    bindStep('tunnel-route','tunnel-draw',()=>lane.tunnelDraw,n=>change(r=>{r.tunnelDraw=n;r.tunnel=n>0;if(r.tunnel){r.water=false;r.locomotives=0;}}));
     const syncCurve=bindSlider('bend',()=>lane.bend,value=>{
       activate();C.bendTracks(board,lane,value);
     },identity,identity,draw,'',fields);
-    fields['reset-route-badges'].onclick=()=>change(r=>delete r.badgeOffsets);
+    const syncCounter=bindSlider('counter',()=>lane.counterPosition??50,value=>{
+      activate();C.setCounterPosition(board,lane,Math.round(value));
+    },identity,identity,draw,'%',fields);
+    fields.counter.ondblclick=()=>change(r=>C.setCounterPosition(board,r,50));
     for(const [key,hex] of Object.entries(C.palette)){
       const button=document.createElement('button');
       button.type='button';button.dataset.color=key;
@@ -1943,7 +2060,7 @@ const BoardCore = (() => {
   $('rename-city-form').addEventListener('submit',event=>{
     event.preventDefault();
     if(selectedCities.length!==1)return;
-    const c=board.cities.find(c=>c.id===selectedCities[0]),name=$('rename').value.trim();if(!c)return;
+    const c=cityById(selectedCities[0]),name=$('rename').value.trim();if(!c)return;
     const key=C.cityNameText(name).toLowerCase();
     if(!key||board.cities.some(other=>other!==c&&C.cityNameText(other.name).toLowerCase()===key)){message('Enter a unique, non-empty city name.',true);$('rename').value=C.cityNameLines(c.name).join('\\n');return;}
     $('rename').blur();
@@ -1992,13 +2109,13 @@ const BoardCore = (() => {
   $('delete-ticket').onclick=()=>{
     const ticket=board.tickets.find(t=>t.id===selectedTicketId);
     if(!ticket)return;
-    const names=[ticket.from,ticket.to].map(cid=>C.cityNameText(board.cities.find(c=>c.id===cid).name));
-    if(!window.confirm('Delete the ticket for '+names.join(' – ')+'?'))return;
+    const names=pairName(ticket.from,ticket.to);
+    if(!window.confirm('Delete the ticket for '+names+'?'))return;
     edit(()=>{board.tickets=board.tickets.filter(t=>t!==ticket);selectedTicketId=null;});
     message('Ticket deleted. Undo is available.');
   };
   function deleteCity(){
-    const city=board.cities.find(c=>c.id===selectedCities[0]);
+    const city=cityById(selectedCities[0]);
     if(!city||selectedCities.length!==1)return;
     const connected=item=>item.from===city.id||item.to===city.id;
     const tracks=board.routes.filter(connected).length;
@@ -2029,9 +2146,7 @@ const BoardCore = (() => {
   }
   $('delete-city').onclick=deleteCity;
   $('board-title').addEventListener('change',()=>edit(()=>board.title=$('board-title').value.trim()||'MY TRAIN MAP'));
-  $('show-border').onchange=()=>edit(()=>{board.showBorder=$('show-border').checked;});
-  $('show-compass').onchange=()=>edit(()=>{board.showCompass=$('show-compass').checked;});
-  $('show-title').onchange=()=>edit(()=>{board.showTitle=$('show-title').checked;if(board.showTitle&&!board.showBorder)for(const c of board.cities)c.y=Math.max(C.cityBounds(board).top,c.y);});
+  $('show-title').onchange=()=>edit(()=>board.showTitle=$('show-title').checked);
   $('trackers').onchange=()=>edit(()=>{board.trackers=$('trackers').checked;if(board.trackers)for(const c of board.cities)c.y=Math.max(C.cityBounds(board).top,c.y);});
   $('scoring').onchange=()=>edit(()=>board.scoring=$('scoring').checked);
   $('paper-size').onchange=()=>edit(()=>C.resizeBoard(board,$('paper-size').value));
@@ -2063,17 +2178,29 @@ const BoardCore = (() => {
     try{
       if(file.size>2_000_000)throw Error('Background SVG must be smaller than 2 MB.');
       const asset=parseBackgroundSvg(await file.text(),file.name);
-      edit(()=>{board.terrain={...C.terrainState(board),type:'uploaded',asset,zoom:100,x:0,y:0};});
+      edit(()=>{board.terrain={...C.terrainState(board),type:'uploaded',asset,applyTheme:true,zoom:100,x:0,y:0};});
       if(!saveFailure)message(`Added ${file.name}. Save the project to keep its background.`);
     }catch(error){message(`Could not add background: ${error.message}`,true);}finally{$('terrain-file').value='';}
   };
   $('remove-terrain').onclick=()=>{
     if(!window.confirm('Do you want to clear the background?'))return;
-    edit(()=>{board.terrain={...C.terrainState(board),type:'none'};delete board.terrain.asset;});
+    edit(()=>{board.terrain={...C.terrainState(board),type:'none'};delete board.terrain.asset;board.background=C.themeFor(board).paper;});
   };
+  $('apply-map-theme').onchange=()=>edit(()=>board.terrain.applyTheme=$('apply-map-theme').checked);
   $('show-terrain').onclick=()=>edit(()=>{board.terrain.type='uploaded';});
   $('reset-terrain').onclick=()=>edit(()=>{board.terrain={...C.terrainState(board),x:0,y:0,zoom:100};});
   const syncSliders=[];
+  function bindValueBox(box,sync,commit){
+    box.onfocus=()=>box.select();
+    box.onchange=()=>commit(box.valueAsNumber);
+    box.onkeydown=event=>{
+      if(event.key!=='Escape'&&event.key!=='Enter')return;
+      event.preventDefault();
+      event.stopPropagation();
+      if(event.key==='Escape')sync();else commit(box.valueAsNumber);
+      box.blur();
+    };
+  }
   function bindSlider(id,read,apply,fromSlider,toPosition,preview,unit='%',fields=null){
     const slider=fields?fields[id]:$(id),box=fields?fields[id+'-value']:$(id+'-value');
     let before=null,source=null;
@@ -2104,23 +2231,12 @@ const BoardCore = (() => {
       before=source=null;
       render();
     };
-    box.onfocus=()=>box.select();
-    box.onkeydown=event=>{
-      if(event.key==='Escape'||event.key==='Enter'){
-        event.preventDefault();
-        event.stopPropagation();
-        if(event.key==='Escape')sync();else commitValue();
-        box.blur();
-      }
-    };
-    box.onchange=commitValue;
-    function commitValue(){
-      const value=box.valueAsNumber;
+    bindValueBox(box,sync,value=>{
       if(!Number.isFinite(value)){sync();return;}
       const next=rounded(Math.max(Number(box.min),Math.min(Number(box.max),value)));
       if(next===rounded(read())){sync();return;}
       edit(()=>apply(next));
-    }
+    });
     return sync;
   }
   bindSlider('map-scale',()=>board.mapScale,(value,source)=>C.scaleMap(board,value,source),
@@ -2134,29 +2250,26 @@ const BoardCore = (() => {
       key==='zoom'?C.terrainZoomFromSlider:identity,
       key==='zoom'?C.terrainSliderFromZoom:identity,paintTerrain);
   }
-  const backgroundPresets=[...document.querySelectorAll('[data-background]')];
-  const backgroundPicker=$('map-background');
-  let customBackground=null;
-  function syncBackgroundOptions(){
-    const color=board.background.toLowerCase();
-    const selected=backgroundPresets.find(button=>button.dataset.background===color);
-    for(const button of backgroundPresets)button.setAttribute('aria-pressed',String(button===selected));
-    $('custom-background').setAttribute('aria-pressed',String(!selected));
-    if(!selected)customBackground=color;
-    if(!backgroundBefore)backgroundPicker.value=customBackground||color;
+  const themePicker=$('theme');
+  function setSwatches(node,colors){
+    const {ink,frame,accent,paper}=colors;
+    const swatches=frame?[ink,frame,accent]:[ink,accent,paper];
+    ['first','second','third'].forEach((key,i)=>node.style.setProperty('--'+key,swatches[i]));
   }
-  $('custom-background').onclick=()=>{
-    if(customBackground)edit(()=>board.background=customBackground);
-    else backgroundPicker.click();
-  };
-  backgroundPicker.addEventListener('input',()=>{
-    if(!backgroundBefore)backgroundBefore=snapshot();
-    board.background=backgroundPicker.value;
-    syncBackgroundOptions();
-    draw();
+  for(const [id,colors] of Object.entries(C.themes)){
+    const option=new Option(colors.name,id);
+    setSwatches(option,colors);
+    themePicker.add(option);
+  }
+  function syncTheme(){
+    themePicker.value=board.theme;
+    setSwatches(themePicker.parentElement,C.themeFor(board));
+  }
+  themePicker.onchange=()=>edit(()=>{
+    board.theme=themePicker.value;
+    // Preserve the colour visible through transparent or faded SVGs.
+    if(C.terrainState(board).type!=='uploaded')board.background=C.themeFor(board).paper;
   });
-  backgroundPicker.addEventListener('change',()=>{if(backgroundBefore){record(backgroundBefore);backgroundBefore=null;render();}else edit(()=>board.background=$('map-background').value);});
-  backgroundPresets.forEach(button=>button.onclick=()=>edit(()=>board.background=button.dataset.background));
   function history(isRedo){
     const source=isRedo?redo:undo,target=isRedo?undo:redo;
     if(!source.length)return;
@@ -2272,8 +2385,7 @@ const BoardCore = (() => {
     try{
       const project=readBrowserProjects().find(entry=>entry.name===browserProjectList.value);
       if(!project)throw Error('The saved copy is missing.');
-      const loaded=C.validate(project.board);C.pinLabels(loaded);
-      openBoard(loaded,project.name);
+      openBoard(loadBoard(project.board),project.name);
       browserProjectDialog.close();
       if(!saveFailure)message(`Opened “${project.name}”. Undo returns to your previous board.`);
     }catch(error){browserProjectMessage(`Could not open project. ${error.message}`,true);}
@@ -2299,17 +2411,17 @@ const BoardCore = (() => {
   $('preview-export-tracking').onclick=()=>{download(C.trackingHTML(board),'text/html',filename()+'-tracking-letter.html');message('Letter tracking sheet exported. Open it to print or Save as PDF at 100%.');};
   $('view-scoreboard').onclick=()=>{
     const preview=$('scoreboard-preview');
-    if(!preview.hasAttribute('src'))preview.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(C.trackingSheet(board));
+    preview.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(C.trackingSheet(board));
     $('scoreboard-dialog').showModal();
   };
   $('print-tickets').onclick=()=>{if(!board.tickets.length)return;preparePrint('tickets');window.print();};
-  $('export-tickets').onclick=()=>{if(!board.tickets.length)return;download(C.ticketHTML(board),'text/html',filename()+'-tickets-letter.html');message('Letter ticket sheets exported. Open the HTML file to print or Save as PDF at 100%.');};
+  $('export-tickets').onclick=()=>{if(!board.tickets.length)return;download(C.ticketHTML(board),'text/html',filename()+'-tickets-letter.html');message('Ticket sheets exported. Print double-sided at 100% and flip on the long edge.');};
   window.addEventListener('beforeprint',()=>{if(!document.body.dataset.print)preparePrint($('scoreboard-dialog').open?'tracking':'board');});
-  window.addEventListener('afterprint',()=>{delete document.body.dataset.print;$('page-format').textContent=C.mapPrintCSS(board);});
+  window.addEventListener('afterprint',()=>{delete document.body.dataset.print;$('print-board').replaceChildren();$('page-format').textContent=C.mapPrintCSS(board);});
   $('open').onclick=()=>$('file').click();
   $('file').addEventListener('change',async()=>{
     const file=$('file').files[0];if(!file)return;
-    try{if(file.size>12_000_000)throw Error('Project file must be smaller than 12 MB.');const loaded=C.validate(JSON.parse(await file.text()));C.pinLabels(loaded);openBoard(loaded);message(`Opened ${file.name}. Undo returns to your previous board.`);}catch(error){message(`Could not open project: ${error.message}`,true);}finally{$('file').value='';}
+    try{if(file.size>12_000_000)throw Error('Project file must be smaller than 12 MB.');openBoard(loadBoard(JSON.parse(await file.text())));message(`Opened ${file.name}. Undo returns to your previous board.`);}catch(error){message(`Could not open project: ${error.message}`,true);}finally{$('file').value='';}
   });
   $('new').onclick=()=>{if(!window.confirm('Start a new empty board? You can undo this, or save the current project first.'))return;openBoard(C.empty());message('Empty board ready. Add your first city.');};
   function restoreSaveTarget(working){
@@ -2319,8 +2431,7 @@ const BoardCore = (() => {
     if(typeof name==='string'){
       const copy=projects.find(project=>project.name===name);
       if(!copy)return;
-      const saved=C.validate(copy.board);
-      C.pinLabels(saved);
+      const saved=loadBoard(copy.board);
       activeProject={name,saved:JSON.stringify(saved)};
       return;
     }
@@ -2331,7 +2442,7 @@ const BoardCore = (() => {
     for(const project of projects){
       if(project.board.cities?.length!==board.cities.length||project.board.routes?.length!==board.routes.length)continue;
       let saved;
-      try{saved=C.validate(project.board);C.pinLabels(saved);}
+      try{saved=loadBoard(project.board);}
       catch{continue;}
       if(JSON.stringify(saved)!==current)continue;
       if(match)return;
@@ -2345,8 +2456,7 @@ const BoardCore = (() => {
   try{
     const working=JSON.parse(localStorage.getItem(storageKey));
     if(working){
-      board=C.validate(working);
-      C.pinLabels(board);
+      board=loadBoard(working);
       message('Restored your last board from this browser.');
       try{restoreSaveTarget(working);}
       catch{message('Could not check the saved project. Use Export to keep a JSON backup.',true);}
